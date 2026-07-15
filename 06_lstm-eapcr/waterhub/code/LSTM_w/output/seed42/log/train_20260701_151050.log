@@ -1,0 +1,20 @@
+2026-07-01 15:10:52,513 - INFO - Total number of parameters: 286998
+2026-07-01 15:10:52,514 - INFO - Model structure:
+EAPCR(
+  (lstms): ModuleList(
+    (0-3): 4 x LSTM(1, 128, batch_first=True)
+  )
+  (fc): Sequential(
+    (0): Linear(in_features=128, out_features=16, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.3, inplace=False)
+    (3): Linear(in_features=16, out_features=2, bias=True)
+  )
+  (res): Sequential(
+    (0): Linear(in_features=512, out_features=32, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.3, inplace=False)
+    (3): Linear(in_features=32, out_features=2, bias=True)
+  )
+  (scorer): Linear(in_features=128, out_features=1, bias=True)
+)

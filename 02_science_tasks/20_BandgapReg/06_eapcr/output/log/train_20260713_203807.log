@@ -1,0 +1,67 @@
+2026-07-13 20:38:07,796 - INFO - seed: 42
+2026-07-13 20:38:07,796 - INFO - epochs: 300
+2026-07-13 20:38:07,796 - INFO - batch size: 16
+2026-07-13 20:38:07,796 - INFO - learning rate: 0.0005
+2026-07-13 20:38:07,796 - INFO - dropout probability: 0.3
+2026-07-13 20:38:08,162 - INFO - Model structure：
+EAPCR(
+  (embedding): Embedding(102, 32)
+  (tanh): Tanh()
+  (conv1): Sequential(
+    (0): Conv2d(1, 4, kernel_size=(5, 5), stride=(2, 2), padding=(1, 1))
+    (1): ReLU()
+    (2): Dropout(p=0.3, inplace=False)
+  )
+  (conv2): Sequential(
+    (0): Conv2d(1, 4, kernel_size=(5, 5), stride=(2, 2), padding=(1, 1))
+    (1): ReLU()
+    (2): Dropout(p=0.3, inplace=False)
+  )
+  (fc): Sequential(
+    (0): Linear(in_features=512, out_features=32, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.3, inplace=False)
+    (3): Linear(in_features=32, out_features=1, bias=True)
+  )
+  (res): Sequential(
+    (0): Linear(in_features=576, out_features=32, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.3, inplace=False)
+    (3): Linear(in_features=32, out_features=1, bias=True)
+  )
+)
+2026-07-13 20:38:08,162 - INFO - Total number of parameters: 38419
+2026-07-13 20:38:14,539 - INFO - fold 1
+2026-07-13 20:38:14,539 - INFO - R2: 0.7092
+2026-07-13 20:38:14,539 - INFO - MAE: 0.2488
+2026-07-13 20:38:14,539 - INFO - MSE: 0.0985
+2026-07-13 20:38:14,539 - INFO - RMSE: 0.3139
+2026-07-13 20:38:17,967 - INFO - Early stopping at epoch 179, best epoch 129, best R2 0.7533
+2026-07-13 20:38:18,131 - INFO - fold 2
+2026-07-13 20:38:18,131 - INFO - R2: 0.7533
+2026-07-13 20:38:18,131 - INFO - MAE: 0.2687
+2026-07-13 20:38:18,131 - INFO - MSE: 0.1090
+2026-07-13 20:38:18,131 - INFO - RMSE: 0.3302
+2026-07-13 20:38:19,844 - INFO - Early stopping at epoch 89, best epoch 39, best R2 0.6599
+2026-07-13 20:38:19,991 - INFO - fold 3
+2026-07-13 20:38:19,992 - INFO - R2: 0.6599
+2026-07-13 20:38:19,992 - INFO - MAE: 0.3209
+2026-07-13 20:38:19,992 - INFO - MSE: 0.2475
+2026-07-13 20:38:19,992 - INFO - RMSE: 0.4975
+2026-07-13 20:38:21,228 - INFO - Early stopping at epoch 64, best epoch 14, best R2 0.6639
+2026-07-13 20:38:21,382 - INFO - fold 4
+2026-07-13 20:38:21,382 - INFO - R2: 0.6639
+2026-07-13 20:38:21,382 - INFO - MAE: 0.2956
+2026-07-13 20:38:21,382 - INFO - MSE: 0.1771
+2026-07-13 20:38:21,382 - INFO - RMSE: 0.4209
+2026-07-13 20:38:23,931 - INFO - Early stopping at epoch 134, best epoch 84, best R2 0.7684
+2026-07-13 20:38:24,090 - INFO - fold 5
+2026-07-13 20:38:24,091 - INFO - R2: 0.7684
+2026-07-13 20:38:24,091 - INFO - MAE: 0.3153
+2026-07-13 20:38:24,091 - INFO - MSE: 0.1620
+2026-07-13 20:38:24,091 - INFO - RMSE: 0.4025
+2026-07-13 20:38:24,091 - INFO - ========= Cross-validation Averages =========
+2026-07-13 20:38:24,091 - INFO - Mean R2: 0.768351 ± 0.044501
+2026-07-13 20:38:24,091 - INFO - Mean MAE: 0.315295 ± 0.027485
+2026-07-13 20:38:24,091 - INFO - Mean MSE: 0.161966 ± 0.053546
+2026-07-13 20:38:24,091 - INFO - Mean RMSE: 0.402450 ± 0.066343

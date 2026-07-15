@@ -1,0 +1,52 @@
+﻿feature,original_value,mapped_value,count
+f1_Age,"(27.999, 45.0]",0,196
+f1_Age,"(45.0, 52.0]",1,191
+f1_Age,"(52.0, 57.0]",2,201
+f1_Age,"(57.0, 62.0]",3,175
+f1_Age,"(62.0, 77.0]",4,155
+,,,
+f2_Sex,M,5,725
+f2_Sex,F,6,193
+,,,
+f3_ChestPainType,ATA,7,173
+f3_ChestPainType,NAP,8,203
+f3_ChestPainType,ASY,9,496
+f3_ChestPainType,TA,10,46
+,,,
+f4_RestingBP,"(135.2, 145.0]",11,189
+f4_RestingBP,"(145.0, 200.0]",12,178
+f4_RestingBP,"(128.0, 135.2]",13,177
+f4_RestingBP,"(-0.001, 120.0]",14,293
+f4_RestingBP,"(120.0, 128.0]",15,81
+,,,
+f5_Cholesterol,"(276.0, 603.0]",16,181
+f5_Cholesterol,"(134.8, 209.0]",17,187
+f5_Cholesterol,"(209.0, 238.2]",18,180
+f5_Cholesterol,"(238.2, 276.0]",19,186
+f5_Cholesterol,"(-0.001, 134.8]",20,184
+,,,
+f6_FastingBS,0,21,704
+f6_FastingBS,1,22,214
+,,,
+f7_RestingECG,Normal,23,552
+f7_RestingECG,ST,24,178
+f7_RestingECG,LVH,25,188
+,,,
+f8_MaxHR,"(160.0, 202.0]",26,176
+f8_MaxHR,"(144.0, 160.0]",27,187
+f8_MaxHR,"(59.999, 115.0]",28,193
+f8_MaxHR,"(115.0, 130.0]",29,201
+f8_MaxHR,"(130.0, 144.0]",30,161
+,,,
+f9_ExerciseAngina,N,31,547
+f9_ExerciseAngina,Y,32,371
+,,,
+f10_Oldpeak,"(-0.001, 0.295]",33,381
+f10_Oldpeak,"(0.295, 0.409]",34,204
+f10_Oldpeak,"(0.409, 0.5]",35,150
+f10_Oldpeak,"(0.5, 1.0]",36,183
+,,,
+f11_ST_Slope,Up,37,395
+f11_ST_Slope,Flat,38,460
+f11_ST_Slope,Down,39,63
+,,,

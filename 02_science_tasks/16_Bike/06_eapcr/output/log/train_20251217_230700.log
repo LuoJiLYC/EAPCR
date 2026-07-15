@@ -1,0 +1,63 @@
+2025-12-17 23:07:00,539 - INFO - seed: 42
+2025-12-17 23:07:00,539 - INFO - epochs: 400
+2025-12-17 23:07:00,539 - INFO - batch size: 1024
+2025-12-17 23:07:00,539 - INFO - learning rate: 0.0005
+2025-12-17 23:07:00,539 - INFO - dropout probability: 0.1
+2025-12-17 23:07:00,708 - INFO - Model structure：
+EAPCR(
+  (embedding): Embedding(174, 32)
+  (tanh): Tanh()
+  (conv1): Sequential(
+    (0): Conv2d(1, 4, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (1): ReLU()
+    (2): Dropout(p=0.1, inplace=False)
+  )
+  (conv2): Sequential(
+    (0): Conv2d(1, 4, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+    (1): ReLU()
+    (2): Dropout(p=0.1, inplace=False)
+  )
+  (fc): Sequential(
+    (0): Linear(in_features=1152, out_features=1024, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.1, inplace=False)
+    (3): Linear(in_features=1024, out_features=1, bias=True)
+  )
+  (res): Sequential(
+    (0): Linear(in_features=384, out_features=1024, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.1, inplace=False)
+    (3): Linear(in_features=1024, out_features=1, bias=True)
+  )
+)
+2025-12-17 23:07:00,708 - INFO - Total number of parameters: 1582611
+2025-12-17 23:07:41,624 - INFO - fold 1
+2025-12-17 23:07:41,624 - INFO - R2: 0.9481
+2025-12-17 23:07:41,624 - INFO - MAE: 26.5817
+2025-12-17 23:07:41,624 - INFO - MSE: 1641.9082
+2025-12-17 23:07:41,624 - INFO - RMSE: 40.5205
+2025-12-17 23:08:22,728 - INFO - fold 2
+2025-12-17 23:08:22,728 - INFO - R2: 0.9512
+2025-12-17 23:08:22,728 - INFO - MAE: 25.9270
+2025-12-17 23:08:22,728 - INFO - MSE: 1574.4799
+2025-12-17 23:08:22,728 - INFO - RMSE: 39.6797
+2025-12-17 23:09:01,960 - INFO - fold 3
+2025-12-17 23:09:01,960 - INFO - R2: 0.9446
+2025-12-17 23:09:01,960 - INFO - MAE: 27.8051
+2025-12-17 23:09:01,960 - INFO - MSE: 1771.2168
+2025-12-17 23:09:01,960 - INFO - RMSE: 42.0858
+2025-12-17 23:09:40,767 - INFO - fold 4
+2025-12-17 23:09:40,768 - INFO - R2: 0.9523
+2025-12-17 23:09:40,768 - INFO - MAE: 27.3529
+2025-12-17 23:09:40,768 - INFO - MSE: 1644.8518
+2025-12-17 23:09:40,768 - INFO - RMSE: 40.5568
+2025-12-17 23:10:19,930 - INFO - fold 5
+2025-12-17 23:10:19,930 - INFO - R2: 0.9491
+2025-12-17 23:10:19,930 - INFO - MAE: 26.8923
+2025-12-17 23:10:19,930 - INFO - MSE: 1734.0736
+2025-12-17 23:10:19,930 - INFO - RMSE: 41.6422
+2025-12-17 23:10:19,930 - INFO - ========= Cross-validation Averages =========
+2025-12-17 23:10:19,933 - INFO - Mean R2: 0.949070 ± 0.002662
+2025-12-17 23:10:19,933 - INFO - Mean MAE: 26.892307 ± 0.643709
+2025-12-17 23:10:19,933 - INFO - Mean MSE: 1734.073608 ± 70.485878
+2025-12-17 23:10:19,933 - INFO - Mean RMSE: 41.642208 ± 0.861157

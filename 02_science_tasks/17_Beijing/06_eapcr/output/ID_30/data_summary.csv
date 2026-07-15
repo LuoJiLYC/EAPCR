@@ -1,0 +1,13 @@
+ ,str_or_number,Min,Max,Unique Count,id_size
+Feature_1,0,2010,2014,5,5
+Feature_2,0,1,12,12,12
+Feature_3,0,1,31,31,30
+Feature_4,0,0,23,24,24
+Feature_5,0,-40,28,69,30
+Feature_6,0,-19.0,42.0,64,30
+Feature_7,0,991.0,1046.0,60,30
+Feature_8,1,-,-,4,4
+Feature_9,0,0.45,565.49,2723,24
+Feature_10,0,0,27,28,28
+Feature_11,0,0,36,37,2
+label,0,0.0,994.0,581,581

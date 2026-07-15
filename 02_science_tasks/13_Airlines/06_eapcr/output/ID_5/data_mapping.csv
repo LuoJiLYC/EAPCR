@@ -1,0 +1,105 @@
+﻿feature,original_value,mapped_value,count
+f1_Gender,Female,0,65703
+f1_Gender,Male,1,63784
+,,,
+f2_Customer Type,Loyal Customer,2,105773
+f2_Customer Type,disloyal Customer,3,23714
+,,,
+f3_Age,"(54.0, 85.0]",4,23538
+f3_Age,"(44.0, 54.0]",5,26757
+f3_Age,"(6.999, 25.0]",6,28089
+f3_Age,"(25.0, 36.0]",7,26346
+f3_Age,"(36.0, 44.0]",8,24757
+,,,
+f4_Type of Travel,Personal Travel,9,40042
+f4_Type of Travel,Business travel,10,89445
+,,,
+f5_Class,Eco,11,58117
+f5_Class,Business,12,61990
+f5_Class,Eco Plus,13,9380
+,,,
+f6_Flight Distance,"(49.999, 1136.0]",14,25916
+f6_Flight Distance,"(2134.0, 2738.0]",15,25874
+f6_Flight Distance,"(1725.0, 2134.0]",16,25891
+f6_Flight Distance,"(1136.0, 1725.0]",17,25916
+f6_Flight Distance,"(2738.0, 6951.0]",18,25890
+,,,
+f7_Seat comfort,"(-0.001, 2.0]",19,54308
+f7_Seat comfort,"(3.0, 4.0]",20,28315
+f7_Seat comfort,"(4.0, 5.0]",21,17768
+f7_Seat comfort,"(2.0, 3.0]",22,29096
+,,,
+f8_Departure/Arrival time convenient,"(-0.001, 1.0]",23,27415
+f8_Departure/Arrival time convenient,"(1.0, 3.0]",24,45845
+f8_Departure/Arrival time convenient,"(3.0, 4.0]",25,29504
+f8_Departure/Arrival time convenient,"(4.0, 5.0]",26,26723
+,,,
+f9_Food and drink,"(-0.001, 1.0]",27,26930
+f9_Food and drink,"(1.0, 2.0]",28,27078
+f9_Food and drink,"(2.0, 3.0]",29,28065
+f9_Food and drink,"(3.0, 4.0]",30,27129
+f9_Food and drink,"(4.0, 5.0]",31,20285
+,,,
+f10_Gate location,"(-0.001, 2.0]",32,46940
+f10_Gate location,"(2.0, 3.0]",33,33451
+f10_Gate location,"(3.0, 4.0]",34,29997
+f10_Gate location,"(4.0, 5.0]",35,19099
+,,,
+f11_Inflight wifi service,"(-0.001, 2.0]",36,41757
+f11_Inflight wifi service,"(2.0, 3.0]",37,27518
+f11_Inflight wifi service,"(3.0, 4.0]",38,31474
+f11_Inflight wifi service,"(4.0, 5.0]",39,28738
+,,,
+f12_Inflight entertainment,"(3.0, 4.0]",40,41752
+f12_Inflight entertainment,"(-0.001, 2.0]",41,33854
+f12_Inflight entertainment,"(2.0, 3.0]",42,24133
+f12_Inflight entertainment,"(4.0, 5.0]",43,29748
+,,,
+f13_Online support,"(-0.001, 2.0]",44,31087
+f13_Online support,"(2.0, 3.0]",45,21543
+f13_Online support,"(3.0, 4.0]",46,41406
+f13_Online support,"(4.0, 5.0]",47,35451
+,,,
+f14_Ease of Online booking,"(2.0, 3.0]",48,22344
+f14_Ease of Online booking,"(-0.001, 2.0]",49,33302
+f14_Ease of Online booking,"(4.0, 5.0]",50,34034
+f14_Ease of Online booking,"(3.0, 4.0]",51,39807
+,,,
+f15_On-board service,"(2.0, 3.0]",52,26959
+f15_On-board service,"(3.0, 4.0]",53,40558
+f15_On-board service,"(-0.001, 2.0]",54,30345
+f15_On-board service,"(4.0, 5.0]",55,31625
+,,,
+f16_Leg room service,"(-0.001, 2.0]",56,33223
+f16_Leg room service,"(3.0, 4.0]",57,39583
+f16_Leg room service,"(2.0, 3.0]",58,22397
+f16_Leg room service,"(4.0, 5.0]",59,34284
+,,,
+f17_Baggage handling,3,60,24413
+f17_Baggage handling,4,61,48107
+f17_Baggage handling,1,62,7956
+f17_Baggage handling,2,63,13388
+f17_Baggage handling,5,64,35623
+,,,
+f18_Checkin service,"(4.0, 5.0]",65,26919
+f18_Checkin service,"(-0.001, 2.0]",66,30766
+f18_Checkin service,"(3.0, 4.0]",67,36372
+f18_Checkin service,"(2.0, 3.0]",68,35430
+,,,
+f19_Cleanliness,"(-0.001, 3.0]",69,45019
+f19_Cleanliness,"(3.0, 4.0]",70,48665
+f19_Cleanliness,"(4.0, 5.0]",71,35803
+,,,
+f20_Online boarding,"(-0.001, 2.0]",72,33841
+f20_Online boarding,"(2.0, 3.0]",73,30692
+f20_Online boarding,"(4.0, 5.0]",74,29875
+f20_Online boarding,"(3.0, 4.0]",75,35079
+,,,
+f21_Departure Delay in Minutes,"(-0.001, 2.0]",76,79725
+f21_Departure Delay in Minutes,"(18.0, 1592.0]",77,25849
+f21_Departure Delay in Minutes,"(2.0, 18.0]",78,23913
+,,,
+f22_Arrival Delay in Minutes,"(-0.001, 2.0]",79,78087
+f22_Arrival Delay in Minutes,"(19.0, 1584.0]",80,25657
+f22_Arrival Delay in Minutes,"(2.0, 19.0]",81,25743
+,,,

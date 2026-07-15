@@ -1,0 +1,43 @@
+2026-07-11 20:11:54,047 - INFO - memory                         : None
+2026-07-11 20:11:54,047 - INFO - steps                          : [('standardscaler', StandardScaler()), ('linearregression', LinearRegression())]
+2026-07-11 20:11:54,047 - INFO - transform_input                : None
+2026-07-11 20:11:54,047 - INFO - verbose                        : False
+2026-07-11 20:11:54,047 - INFO - standardscaler                 : StandardScaler()
+2026-07-11 20:11:54,048 - INFO - linearregression               : LinearRegression()
+2026-07-11 20:11:54,048 - INFO - standardscaler__copy           : True
+2026-07-11 20:11:54,048 - INFO - standardscaler__with_mean      : True
+2026-07-11 20:11:54,048 - INFO - standardscaler__with_std       : True
+2026-07-11 20:11:54,048 - INFO - linearregression__copy_X       : True
+2026-07-11 20:11:54,048 - INFO - linearregression__fit_intercept : True
+2026-07-11 20:11:54,048 - INFO - linearregression__n_jobs       : None
+2026-07-11 20:11:54,048 - INFO - linearregression__positive     : False
+2026-07-11 20:11:54,051 - INFO - fold 1
+2026-07-11 20:11:54,051 - INFO - MSE : 0.790533
+2026-07-11 20:11:54,051 - INFO - RMSE: 0.889119
+2026-07-11 20:11:54,051 - INFO - MAE : 0.728432
+2026-07-11 20:11:54,051 - INFO - R²  : 0.666312
+2026-07-11 20:11:54,206 - INFO - fold 2
+2026-07-11 20:11:54,206 - INFO - MSE : 0.777014
+2026-07-11 20:11:54,206 - INFO - RMSE: 0.881484
+2026-07-11 20:11:54,206 - INFO - MAE : 0.678284
+2026-07-11 20:11:54,206 - INFO - R²  : 0.700299
+2026-07-11 20:11:54,366 - INFO - fold 3
+2026-07-11 20:11:54,367 - INFO - MSE : 1.623199
+2026-07-11 20:11:54,367 - INFO - RMSE: 1.274048
+2026-07-11 20:11:54,367 - INFO - MAE : 0.868283
+2026-07-11 20:11:54,367 - INFO - R²  : 0.318940
+2026-07-11 20:11:54,526 - INFO - fold 4
+2026-07-11 20:11:54,526 - INFO - MSE : 0.961142
+2026-07-11 20:11:54,526 - INFO - RMSE: 0.980379
+2026-07-11 20:11:54,526 - INFO - MAE : 0.809222
+2026-07-11 20:11:54,526 - INFO - R²  : 0.562584
+2026-07-11 20:11:54,682 - INFO - fold 5
+2026-07-11 20:11:54,682 - INFO - MSE : 1.221547
+2026-07-11 20:11:54,682 - INFO - RMSE: 1.105236
+2026-07-11 20:11:54,682 - INFO - MAE : 0.846308
+2026-07-11 20:11:54,682 - INFO - R²  : 0.591094
+2026-07-11 20:11:54,803 - INFO - ========= Cross-validation Averages (Regression) =========
+2026-07-11 20:11:54,804 - INFO - Overall MSE : 1.072939 ± 0.317704
+2026-07-11 20:11:54,804 - INFO - Overall RMSE: 1.035828 ± 0.147993
+2026-07-11 20:11:54,804 - INFO - Overall MAE : 0.785389 ± 0.071921
+2026-07-11 20:11:54,804 - INFO - Overall R²  : 0.598139 ± 0.133986

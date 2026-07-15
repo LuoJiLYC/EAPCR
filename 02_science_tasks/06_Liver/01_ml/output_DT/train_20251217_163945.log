@@ -1,0 +1,78 @@
+2025-12-17 16:39:45,396 - INFO - ccp_alpha                      : 0.0
+2025-12-17 16:39:45,396 - INFO - class_weight                   : balanced
+2025-12-17 16:39:45,396 - INFO - criterion                      : gini
+2025-12-17 16:39:45,396 - INFO - max_depth                      : None
+2025-12-17 16:39:45,396 - INFO - max_features                   : None
+2025-12-17 16:39:45,396 - INFO - max_leaf_nodes                 : None
+2025-12-17 16:39:45,396 - INFO - min_impurity_decrease          : 0.0
+2025-12-17 16:39:45,396 - INFO - min_samples_leaf               : 1
+2025-12-17 16:39:45,396 - INFO - min_samples_split              : 2
+2025-12-17 16:39:45,396 - INFO - min_weight_fraction_leaf       : 0.0
+2025-12-17 16:39:45,396 - INFO - random_state                   : 42
+2025-12-17 16:39:45,396 - INFO - splitter                       : best
+2025-12-17 16:39:45,403 - INFO - fold 1
+2025-12-17 16:39:45,403 - INFO - accuracy: 0.5897
+2025-12-17 16:39:45,403 - INFO - Per-class Recall:    [0.2121 0.7381]
+2025-12-17 16:39:45,403 - INFO - Per-class Precision: [0.2414 0.7045]
+2025-12-17 16:39:45,403 - INFO - Per-class F1:        [0.2258 0.7209]
+2025-12-17 16:39:45,403 - INFO - macro Recall:    0.4751
+2025-12-17 16:39:45,403 - INFO - macro Precision: 0.473
+2025-12-17 16:39:45,403 - INFO - macro F1:        0.4734
+2025-12-17 16:39:45,403 - INFO - weighted Recall:    0.5897
+2025-12-17 16:39:45,403 - INFO - weighted Precision: 0.5739
+2025-12-17 16:39:45,403 - INFO - weighted F1:        0.5813
+2025-12-17 16:39:45,509 - INFO - fold 2
+2025-12-17 16:39:45,509 - INFO - accuracy: 0.7094
+2025-12-17 16:39:45,510 - INFO - Per-class Recall:    [0.5294 0.7831]
+2025-12-17 16:39:45,510 - INFO - Per-class Precision: [0.5    0.8025]
+2025-12-17 16:39:45,510 - INFO - Per-class F1:        [0.5143 0.7927]
+2025-12-17 16:39:45,510 - INFO - macro Recall:    0.6563
+2025-12-17 16:39:45,510 - INFO - macro Precision: 0.6512
+2025-12-17 16:39:45,510 - INFO - macro F1:        0.6535
+2025-12-17 16:39:45,510 - INFO - weighted Recall:    0.7094
+2025-12-17 16:39:45,510 - INFO - weighted Precision: 0.7146
+2025-12-17 16:39:45,510 - INFO - weighted F1:        0.7118
+2025-12-17 16:39:45,580 - INFO - fold 3
+2025-12-17 16:39:45,580 - INFO - accuracy: 0.6838
+2025-12-17 16:39:45,580 - INFO - Per-class Recall:    [0.4706 0.7711]
+2025-12-17 16:39:45,580 - INFO - Per-class Precision: [0.4571 0.7805]
+2025-12-17 16:39:45,580 - INFO - Per-class F1:        [0.4638 0.7758]
+2025-12-17 16:39:45,580 - INFO - macro Recall:    0.6208
+2025-12-17 16:39:45,580 - INFO - macro Precision: 0.6188
+2025-12-17 16:39:45,580 - INFO - macro F1:        0.6198
+2025-12-17 16:39:45,580 - INFO - weighted Recall:    0.6838
+2025-12-17 16:39:45,580 - INFO - weighted Precision: 0.6865
+2025-12-17 16:39:45,580 - INFO - weighted F1:        0.6851
+2025-12-17 16:39:45,650 - INFO - fold 4
+2025-12-17 16:39:45,650 - INFO - accuracy: 0.7328
+2025-12-17 16:39:45,650 - INFO - Per-class Recall:    [0.697 0.747]
+2025-12-17 16:39:45,650 - INFO - Per-class Precision: [0.5227 0.8611]
+2025-12-17 16:39:45,651 - INFO - Per-class F1:        [0.5974 0.8   ]
+2025-12-17 16:39:45,651 - INFO - macro Recall:    0.722
+2025-12-17 16:39:45,651 - INFO - macro Precision: 0.6919
+2025-12-17 16:39:45,651 - INFO - macro F1:        0.6987
+2025-12-17 16:39:45,651 - INFO - weighted Recall:    0.7328
+2025-12-17 16:39:45,651 - INFO - weighted Precision: 0.7648
+2025-12-17 16:39:45,651 - INFO - weighted F1:        0.7424
+2025-12-17 16:39:45,719 - INFO - fold 5
+2025-12-17 16:39:45,719 - INFO - accuracy: 0.7414
+2025-12-17 16:39:45,719 - INFO - Per-class Recall:    [0.3636 0.8916]
+2025-12-17 16:39:45,719 - INFO - Per-class Precision: [0.5714 0.7789]
+2025-12-17 16:39:45,720 - INFO - Per-class F1:        [0.4444 0.8315]
+2025-12-17 16:39:45,720 - INFO - macro Recall:    0.6276
+2025-12-17 16:39:45,720 - INFO - macro Precision: 0.6752
+2025-12-17 16:39:45,720 - INFO - macro F1:        0.638
+2025-12-17 16:39:45,720 - INFO - weighted Recall:    0.7414
+2025-12-17 16:39:45,720 - INFO - weighted Precision: 0.7199
+2025-12-17 16:39:45,720 - INFO - weighted F1:        0.7214
+2025-12-17 16:39:45,786 - INFO - ========= Cross-validation Averages =========
+2025-12-17 16:39:45,791 - INFO - Overall accuracy: 0.6913 ± 0.0546
+2025-12-17 16:39:45,791 - INFO - Overall Per-class Recall:    [0.4551 0.7861] ± [0.1623 0.0551]
+2025-12-17 16:39:45,791 - INFO - Overall Per-class Precision: [0.4606 0.7823] ± [0.1147 0.0503]
+2025-12-17 16:39:45,792 - INFO - Overall Per-class F1:        [0.4578 0.7842] ± [0.1236 0.0364]
+2025-12-17 16:39:45,792 - INFO - Overall macro recall:    0.6206 ± 0.0810
+2025-12-17 16:39:45,792 - INFO - Overall macro precision: 0.6215 ± 0.0785
+2025-12-17 16:39:45,792 - INFO - Overall macro f1:        0.6210 ± 0.0763
+2025-12-17 16:39:45,792 - INFO - Overall weighted recall:    0.6913 ± 0.0546
+2025-12-17 16:39:45,792 - INFO - Overall weighted precision: 0.6901 ± 0.0641
+2025-12-17 16:39:45,792 - INFO - Overall weighted f1:        0.6907 ± 0.0566

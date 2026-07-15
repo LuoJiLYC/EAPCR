@@ -1,0 +1,38 @@
+{
+  "accuracy": 0.6584675078999979,
+  "recall_class1": 0.7990317628999882,
+  "precision_class1": 0.098621312813338,
+  "f1_class1": 0.17557242005578258,
+  "recall_class0": 0.6517648516105784,
+  "precision_class0": 0.985509960837732,
+  "f1_class0": 0.7846217977611865,
+  "recall_macro": 0.7253983072552833,
+  "precision_macro": 0.542065636825535,
+  "f1_macro": 0.4800971089084845,
+  "recall_weighted": 0.6584675078999979,
+  "precision_weighted": 0.9451444114916658,
+  "f1_weighted": 0.7569017308004443,
+  "pr_auc_class1": 0.6229172342780153,
+  "pr_auc_class0": 0.9731140949666671,
+  "pr_auc_macro": 0.7980156646223412,
+  "confusion_matrix": [
+    [
+      115758,
+      61849
+    ],
+    [
+      1702,
+      6767
+    ]
+  ],
+  "wall_time_sec": 9445.05,
+  "dataset": "swat",
+  "model": "LSTM_cross_attention",
+  "seed": 7,
+  "epochs": 100,
+  "window_size": 120,
+  "hidden_size": 128,
+  "dropout": 0.5,
+  "batch_size": 1024,
+  "learning_rate": 1e-05
+}

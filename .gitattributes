@@ -1,0 +1,1 @@
+06_lstm-eapcr/swat/data/SWaT_train.csv filter=lfs diff=lfs merge=lfs -text

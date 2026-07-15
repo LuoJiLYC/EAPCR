@@ -1,0 +1,92 @@
+2025-12-17 16:04:20,636 - INFO - memory                         : None
+2025-12-17 16:04:20,636 - INFO - steps                          : [('standardscaler', StandardScaler()), ('logisticregression', LogisticRegression(class_weight='balanced', max_iter=1000, n_jobs=-1,
+                   random_state=42))]
+2025-12-17 16:04:20,636 - INFO - transform_input                : None
+2025-12-17 16:04:20,636 - INFO - verbose                        : False
+2025-12-17 16:04:20,636 - INFO - standardscaler                 : StandardScaler()
+2025-12-17 16:04:20,636 - INFO - logisticregression             : LogisticRegression(class_weight='balanced', max_iter=1000, n_jobs=-1,
+                   random_state=42)
+2025-12-17 16:04:20,637 - INFO - standardscaler__copy           : True
+2025-12-17 16:04:20,637 - INFO - standardscaler__with_mean      : True
+2025-12-17 16:04:20,637 - INFO - standardscaler__with_std       : True
+2025-12-17 16:04:20,637 - INFO - logisticregression__C          : 1.0
+2025-12-17 16:04:20,637 - INFO - logisticregression__class_weight : balanced
+2025-12-17 16:04:20,637 - INFO - logisticregression__dual       : False
+2025-12-17 16:04:20,637 - INFO - logisticregression__fit_intercept : True
+2025-12-17 16:04:20,637 - INFO - logisticregression__intercept_scaling : 1
+2025-12-17 16:04:20,637 - INFO - logisticregression__l1_ratio   : None
+2025-12-17 16:04:20,637 - INFO - logisticregression__max_iter   : 1000
+2025-12-17 16:04:20,637 - INFO - logisticregression__multi_class : deprecated
+2025-12-17 16:04:20,637 - INFO - logisticregression__n_jobs     : -1
+2025-12-17 16:04:20,637 - INFO - logisticregression__penalty    : l2
+2025-12-17 16:04:20,637 - INFO - logisticregression__random_state : 42
+2025-12-17 16:04:20,637 - INFO - logisticregression__solver     : lbfgs
+2025-12-17 16:04:20,637 - INFO - logisticregression__tol        : 0.0001
+2025-12-17 16:04:20,637 - INFO - logisticregression__verbose    : 0
+2025-12-17 16:04:20,637 - INFO - logisticregression__warm_start : False
+2025-12-17 16:04:21,100 - INFO - fold 1
+2025-12-17 16:04:21,100 - INFO - accuracy: 0.8710
+2025-12-17 16:04:21,100 - INFO - Per-class Recall:    [0.75   0.8889]
+2025-12-17 16:04:21,101 - INFO - Per-class Precision: [0.5  0.96]
+2025-12-17 16:04:21,101 - INFO - Per-class F1:        [0.6    0.9231]
+2025-12-17 16:04:21,101 - INFO - macro Recall:    0.8194
+2025-12-17 16:04:21,101 - INFO - macro Precision: 0.73
+2025-12-17 16:04:21,101 - INFO - macro F1:        0.7615
+2025-12-17 16:04:21,101 - INFO - weighted Recall:    0.871
+2025-12-17 16:04:21,101 - INFO - weighted Precision: 0.9006
+2025-12-17 16:04:21,101 - INFO - weighted F1:        0.8814
+2025-12-17 16:04:21,408 - INFO - fold 2
+2025-12-17 16:04:21,408 - INFO - accuracy: 0.8548
+2025-12-17 16:04:21,408 - INFO - Per-class Recall:    [0.75   0.8704]
+2025-12-17 16:04:21,408 - INFO - Per-class Precision: [0.4615 0.9592]
+2025-12-17 16:04:21,409 - INFO - Per-class F1:        [0.5714 0.9126]
+2025-12-17 16:04:21,409 - INFO - macro Recall:    0.8102
+2025-12-17 16:04:21,409 - INFO - macro Precision: 0.7104
+2025-12-17 16:04:21,409 - INFO - macro F1:        0.742
+2025-12-17 16:04:21,409 - INFO - weighted Recall:    0.8548
+2025-12-17 16:04:21,409 - INFO - weighted Precision: 0.895
+2025-12-17 16:04:21,409 - INFO - weighted F1:        0.8686
+2025-12-17 16:04:21,704 - INFO - fold 3
+2025-12-17 16:04:21,704 - INFO - accuracy: 0.8226
+2025-12-17 16:04:21,704 - INFO - Per-class Recall:    [0.75   0.8333]
+2025-12-17 16:04:21,704 - INFO - Per-class Precision: [0.4    0.9574]
+2025-12-17 16:04:21,704 - INFO - Per-class F1:        [0.5217 0.8911]
+2025-12-17 16:04:21,704 - INFO - macro Recall:    0.7917
+2025-12-17 16:04:21,704 - INFO - macro Precision: 0.6787
+2025-12-17 16:04:21,704 - INFO - macro F1:        0.7064
+2025-12-17 16:04:21,704 - INFO - weighted Recall:    0.8226
+2025-12-17 16:04:21,704 - INFO - weighted Precision: 0.8855
+2025-12-17 16:04:21,704 - INFO - weighted F1:        0.8434
+2025-12-17 16:04:22,009 - INFO - fold 4
+2025-12-17 16:04:22,009 - INFO - accuracy: 0.8387
+2025-12-17 16:04:22,009 - INFO - Per-class Recall:    [0.75   0.8519]
+2025-12-17 16:04:22,009 - INFO - Per-class Precision: [0.4286 0.9583]
+2025-12-17 16:04:22,010 - INFO - Per-class F1:        [0.5455 0.902 ]
+2025-12-17 16:04:22,010 - INFO - macro Recall:    0.8009
+2025-12-17 16:04:22,010 - INFO - macro Precision: 0.6935
+2025-12-17 16:04:22,010 - INFO - macro F1:        0.7237
+2025-12-17 16:04:22,010 - INFO - weighted Recall:    0.8387
+2025-12-17 16:04:22,010 - INFO - weighted Precision: 0.89
+2025-12-17 16:04:22,010 - INFO - weighted F1:        0.856
+2025-12-17 16:04:22,345 - INFO - fold 5
+2025-12-17 16:04:22,345 - INFO - accuracy: 0.9344
+2025-12-17 16:04:22,345 - INFO - Per-class Recall:    [1.     0.9259]
+2025-12-17 16:04:22,345 - INFO - Per-class Precision: [0.6364 1.    ]
+2025-12-17 16:04:22,345 - INFO - Per-class F1:        [0.7778 0.9615]
+2025-12-17 16:04:22,345 - INFO - macro Recall:    0.963
+2025-12-17 16:04:22,345 - INFO - macro Precision: 0.8182
+2025-12-17 16:04:22,345 - INFO - macro F1:        0.8697
+2025-12-17 16:04:22,345 - INFO - weighted Recall:    0.9344
+2025-12-17 16:04:22,345 - INFO - weighted Precision: 0.9583
+2025-12-17 16:04:22,345 - INFO - weighted F1:        0.9405
+2025-12-17 16:04:22,410 - INFO - ========= Cross-validation Averages =========
+2025-12-17 16:04:22,417 - INFO - Overall accuracy: 0.8641 ± 0.0386
+2025-12-17 16:04:22,417 - INFO - Overall Per-class Recall:    [0.7949 0.8741] ± [0.1    0.0319]
+2025-12-17 16:04:22,417 - INFO - Overall Per-class Precision: [0.4769 0.9672] ± [0.0826 0.0165]
+2025-12-17 16:04:22,417 - INFO - Overall Per-class F1:        [0.5962 0.9183] ± [0.0911 0.0242]
+2025-12-17 16:04:22,417 - INFO - Overall macro recall:    0.8345 ± 0.0636
+2025-12-17 16:04:22,417 - INFO - Overall macro precision: 0.7221 ± 0.0491
+2025-12-17 16:04:22,417 - INFO - Overall macro f1:        0.7572 ± 0.0575
+2025-12-17 16:04:22,417 - INFO - Overall weighted recall:    0.8641 ± 0.0386
+2025-12-17 16:04:22,417 - INFO - Overall weighted precision: 0.9053 ± 0.0267
+2025-12-17 16:04:22,417 - INFO - Overall weighted f1:        0.8776 ± 0.0337

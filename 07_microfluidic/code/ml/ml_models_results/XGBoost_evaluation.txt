@@ -1,0 +1,11 @@
+
+    Model: XGBoost   (5-Fold Cross Validation)
+    Train R²:   0.999995 +/- 0.000001
+    Test  R²:   0.663761 +/- 0.194275
+    Train MAE:  0.003873 +/- 0.000547
+    Test  MAE:  0.766481 +/- 0.169806
+    Train MSE:  0.000029 +/- 0.000008
+    Test  MSE:  1.520832 +/- 0.690091
+    Train RMSE: 0.005340 +/- 0.000778
+    Test  RMSE: 1.190852 +/- 0.320475
+    

@@ -1,0 +1,42 @@
+2025-12-17 17:51:30,669 - INFO - memory                         : None
+2025-12-17 17:51:30,669 - INFO - steps                          : [('standardscaler', StandardScaler()), ('linearregression', LinearRegression())]
+2025-12-17 17:51:30,669 - INFO - verbose                        : False
+2025-12-17 17:51:30,669 - INFO - standardscaler                 : StandardScaler()
+2025-12-17 17:51:30,669 - INFO - linearregression               : LinearRegression()
+2025-12-17 17:51:30,669 - INFO - standardscaler__copy           : True
+2025-12-17 17:51:30,669 - INFO - standardscaler__with_mean      : True
+2025-12-17 17:51:30,669 - INFO - standardscaler__with_std       : True
+2025-12-17 17:51:30,669 - INFO - linearregression__copy_X       : True
+2025-12-17 17:51:30,670 - INFO - linearregression__fit_intercept : True
+2025-12-17 17:51:30,670 - INFO - linearregression__n_jobs       : None
+2025-12-17 17:51:30,670 - INFO - linearregression__positive     : False
+2025-12-17 17:51:30,696 - INFO - fold 1
+2025-12-17 17:51:30,696 - INFO - MSE : 19379.828368
+2025-12-17 17:51:30,696 - INFO - RMSE: 139.211452
+2025-12-17 17:51:30,696 - INFO - MAE : 104.803351
+2025-12-17 17:51:30,696 - INFO - R²  : 0.387981
+2025-12-17 17:51:30,817 - INFO - fold 2
+2025-12-17 17:51:30,818 - INFO - MSE : 19669.038179
+2025-12-17 17:51:30,818 - INFO - RMSE: 140.246348
+2025-12-17 17:51:30,818 - INFO - MAE : 105.047402
+2025-12-17 17:51:30,818 - INFO - R²  : 0.390309
+2025-12-17 17:51:30,939 - INFO - fold 3
+2025-12-17 17:51:30,939 - INFO - MSE : 20108.007698
+2025-12-17 17:51:30,939 - INFO - RMSE: 141.802707
+2025-12-17 17:51:30,939 - INFO - MAE : 105.622028
+2025-12-17 17:51:30,939 - INFO - R²  : 0.371461
+2025-12-17 17:51:31,062 - INFO - fold 4
+2025-12-17 17:51:31,062 - INFO - MSE : 20801.741036
+2025-12-17 17:51:31,062 - INFO - RMSE: 144.228087
+2025-12-17 17:51:31,062 - INFO - MAE : 107.464093
+2025-12-17 17:51:31,062 - INFO - R²  : 0.396668
+2025-12-17 17:51:31,185 - INFO - fold 5
+2025-12-17 17:51:31,185 - INFO - MSE : 20720.214577
+2025-12-17 17:51:31,185 - INFO - RMSE: 143.945179
+2025-12-17 17:51:31,185 - INFO - MAE : 107.136101
+2025-12-17 17:51:31,185 - INFO - R²  : 0.391446
+2025-12-17 17:51:31,301 - INFO - ========= Cross-validation Averages (Regression) =========
+2025-12-17 17:51:31,302 - INFO - Overall MSE : 20135.732342 ± 561.275329
+2025-12-17 17:51:31,302 - INFO - Overall RMSE: 141.900431 ± 1.978595
+2025-12-17 17:51:31,302 - INFO - Overall MAE : 106.014531 ± 1.087704
+2025-12-17 17:51:31,302 - INFO - Overall R²  : 0.387964 ± 0.008544

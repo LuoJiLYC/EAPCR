@@ -1,0 +1,33 @@
+{
+  "model": "eapcr",
+  "seed": 50,
+  "protocol": "original_fixed_train_test",
+  "reported_epoch": 2000,
+  "train_count": 24044,
+  "test_count": 6012,
+  "final_test": {
+    "mse": 0.19073879718780518,
+    "ci": 0.9037047816652418,
+    "rm2": 0.7380276255205701,
+    "mae": 0.22442664206027985,
+    "rmse": 0.43673653063123213,
+    "r2": 0.7535694241523743
+  },
+  "args": {
+    "model": "eapcr",
+    "seed": 50,
+    "gpu": 1,
+    "data_dir": "data",
+    "output_dir": "results",
+    "epochs": 2000,
+    "batch_size": 128,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0,
+    "dropout": 0.4
+  },
+  "model_parameters": {
+    "hidden_embedding": 192,
+    "cnn_filters": 128,
+    "patch_dim": 128
+  }
+}

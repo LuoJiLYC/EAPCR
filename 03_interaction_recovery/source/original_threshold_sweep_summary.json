@@ -1,0 +1,96 @@
+{
+  "selection_note": "Exploratory threshold selected against known synthetic truth",
+  "positive_pairs": 8,
+  "all_unordered_pairs": 1770,
+  "positive_prevalence": 0.004519774011299435,
+  "average_precision": 0.760551948051948,
+  "trapezoidal_pr_auc": 0.7542524759639585,
+  "current_top_k": {
+    "predicted_pairs": 8,
+    "threshold": 0.008913309795260428,
+    "true_positive": 6,
+    "false_positive": 2,
+    "false_negative": 2,
+    "true_negative": 1760,
+    "precision": 0.75,
+    "recall": 0.75,
+    "f1": 0.75
+  },
+  "best_f1": {
+    "predicted_pairs": 7,
+    "threshold": 0.008938237733095884,
+    "true_positive": 6,
+    "false_positive": 1,
+    "false_negative": 2,
+    "true_negative": 1761,
+    "precision": 0.8571428571428571,
+    "recall": 0.75,
+    "f1": 0.7999999999999999
+  },
+  "true_pair_ranks": [
+    {
+      "rank": 1,
+      "pair": [
+        2,
+        57
+      ],
+      "giu": 0.011606351802274584
+    },
+    {
+      "rank": 2,
+      "pair": [
+        4,
+        55
+      ],
+      "giu": 0.01038737656801939
+    },
+    {
+      "rank": 3,
+      "pair": [
+        5,
+        54
+      ],
+      "giu": 0.01029909175330773
+    },
+    {
+      "rank": 4,
+      "pair": [
+        3,
+        56
+      ],
+      "giu": 0.01014331102732569
+    },
+    {
+      "rank": 6,
+      "pair": [
+        1,
+        58
+      ],
+      "giu": 0.009374320070929823
+    },
+    {
+      "rank": 7,
+      "pair": [
+        6,
+        53
+      ],
+      "giu": 0.008938237733095884
+    },
+    {
+      "rank": 33,
+      "pair": [
+        0,
+        59
+      ],
+      "giu": 0.006034456302262843
+    },
+    {
+      "rank": 44,
+      "pair": [
+        7,
+        52
+      ],
+      "giu": 0.005182962019890547
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+
+    Model: Decision Tree   (5-Fold Cross Validation)
+    Train R²:   1.000000 +/- 0.000000
+    Test  R²:   0.609149 +/- 0.221076
+    Train MAE:  0.000000 +/- 0.000000
+    Test  MAE:  0.845620 +/- 0.182949
+    Train MSE:  0.000000 +/- 0.000000
+    Test  MSE:  1.770919 +/- 0.739294
+    Train RMSE: 0.000000 +/- 0.000000
+    Test  RMSE: 1.288593 +/- 0.332335
+    

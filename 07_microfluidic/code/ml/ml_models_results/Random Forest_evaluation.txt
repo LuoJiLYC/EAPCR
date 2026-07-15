@@ -1,0 +1,11 @@
+
+    Model: Random Forest   (5-Fold Cross Validation)
+    Train R²:   0.967065 +/- 0.006810
+    Test  R²:   0.658115 +/- 0.308889
+    Train MAE:  0.280596 +/- 0.019600
+    Test  MAE:  0.737250 +/- 0.160411
+    Train MSE:  0.196716 +/- 0.026203
+    Test  MSE:  1.383122 +/- 0.723785
+    Train RMSE: 0.442459 +/- 0.030756
+    Test  RMSE: 1.136727 +/- 0.301616
+    

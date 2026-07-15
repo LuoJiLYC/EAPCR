@@ -1,0 +1,169 @@
+﻿feature,original_value,mapped_value,count
+f1_erythema,2,0,215
+f1_erythema,3,1,90
+f1_erythema,1,2,57
+f1_erythema,0,3,4
+,,,
+f2_scaling,2,4,195
+f2_scaling,3,5,52
+f2_scaling,1,6,111
+f2_scaling,0,7,8
+,,,
+f3_definite-borders,0,8,59
+f3_definite-borders,3,9,46
+f3_definite-borders,2,10,168
+f3_definite-borders,1,11,93
+,,,
+f4_itching,3,12,76
+f4_itching,2,13,100
+f4_itching,0,14,118
+f4_itching,1,15,72
+,,,
+f5_koebner phenomenon,0,16,224
+f5_koebner phenomenon,1,17,70
+f5_koebner phenomenon,2,18,54
+f5_koebner phenomenon,3,19,18
+,,,
+f6_polygonal papules,0,20,297
+f6_polygonal papules,3,21,27
+f6_polygonal papules,2,22,41
+f6_polygonal papules,1,23,1
+,,,
+f7_follicular papules,0,24,333
+f7_follicular papules,3,25,6
+f7_follicular papules,1,26,11
+f7_follicular papules,2,27,16
+,,,
+f8_oral-mucosal involvement,0,28,299
+f8_oral-mucosal involvement,3,29,13
+f8_oral-mucosal involvement,2,30,45
+f8_oral-mucosal involvement,1,31,9
+,,,
+f9_knee elbow involvement,1,32,28
+f9_knee elbow involvement,0,33,251
+f9_knee elbow involvement,3,34,23
+f9_knee elbow involvement,2,35,64
+,,,
+f10_scalp involvement,0,36,264
+f10_scalp involvement,1,37,30
+f10_scalp involvement,2,38,56
+f10_scalp involvement,3,39,16
+,,,
+f11_family history,0,40,320
+f11_family history,1,41,46
+,,,
+f12_melanin incontinence,0,42,296
+f12_melanin incontinence,1,43,8
+f12_melanin incontinence,2,44,46
+f12_melanin incontinence,3,45,16
+,,,
+f13_eosinophils in the infiltrate,0,46,324
+f13_eosinophils in the infiltrate,2,47,9
+f13_eosinophils in the infiltrate,1,48,33
+,,,
+f14_pnl infiltrate,0,49,235
+f14_pnl infiltrate,1,50,69
+f14_pnl infiltrate,3,51,7
+f14_pnl infiltrate,2,52,55
+,,,
+f15_fibrosis of the papillary dermis,0,53,312
+f15_fibrosis of the papillary dermis,3,54,23
+f15_fibrosis of the papillary dermis,1,55,8
+f15_fibrosis of the papillary dermis,2,56,23
+,,,
+f16_exocytosis,3,57,62
+f16_exocytosis,1,58,57
+f16_exocytosis,0,59,118
+f16_exocytosis,2,60,129
+,,,
+f17_acanthosis,2,61,210
+f17_acanthosis,3,62,75
+f17_acanthosis,1,63,71
+f17_acanthosis,0,64,10
+,,,
+f18_hyperkeratosis,0,65,227
+f18_hyperkeratosis,2,66,44
+f18_hyperkeratosis,1,67,90
+f18_hyperkeratosis,3,68,5
+,,,
+f19_parakeratosis,0,69,86
+f19_parakeratosis,2,70,132
+f19_parakeratosis,3,71,30
+f19_parakeratosis,1,72,118
+,,,
+f20_clubbing of the rete ridges,0,73,252
+f20_clubbing of the rete ridges,2,74,61
+f20_clubbing of the rete ridges,1,75,19
+f20_clubbing of the rete ridges,3,76,34
+,,,
+f21_elongation of the rete ridges,0,77,198
+f21_elongation of the rete ridges,2,78,95
+f21_elongation of the rete ridges,3,79,50
+f21_elongation of the rete ridges,1,80,23
+,,,
+f22_thinning of the suprapapillary epidermis,0,81,256
+f22_thinning of the suprapapillary epidermis,2,82,60
+f22_thinning of the suprapapillary epidermis,3,83,31
+f22_thinning of the suprapapillary epidermis,1,84,19
+,,,
+f23_spongiform pustule,0,85,296
+f23_spongiform pustule,2,86,26
+f23_spongiform pustule,1,87,38
+f23_spongiform pustule,3,88,6
+,,,
+f24_munro microabcess,0,89,286
+f24_munro microabcess,1,90,37
+f24_munro microabcess,2,91,33
+f24_munro microabcess,3,92,10
+,,,
+f25_focal hypergranulosis,0,93,295
+f25_focal hypergranulosis,2,94,43
+f25_focal hypergranulosis,3,95,15
+f25_focal hypergranulosis,1,96,13
+,,,
+f26_disappearance of the granular layer,0,97,273
+f26_disappearance of the granular layer,3,98,14
+f26_disappearance of the granular layer,2,99,49
+f26_disappearance of the granular layer,1,100,30
+,,,
+f27_vacuolisation and damage of the basal layer,0,101,294
+f27_vacuolisation and damage of the basal layer,2,102,43
+f27_vacuolisation and damage of the basal layer,3,103,26
+f27_vacuolisation and damage of the basal layer,1,104,3
+,,,
+f28_spongiosis,3,105,43
+f28_spongiosis,0,106,199
+f28_spongiosis,2,107,96
+f28_spongiosis,1,108,28
+,,,
+f29_saw-tooth appearance of retes,0,109,294
+f29_saw-tooth appearance of retes,2,110,40
+f29_saw-tooth appearance of retes,3,111,27
+f29_saw-tooth appearance of retes,1,112,5
+,,,
+f30_follicular horn plug,0,113,344
+f30_follicular horn plug,1,114,10
+f30_follicular horn plug,2,115,8
+f30_follicular horn plug,3,116,4
+,,,
+f31_perifollicular parakeratosis,0,117,345
+f31_perifollicular parakeratosis,2,118,13
+f31_perifollicular parakeratosis,1,119,4
+f31_perifollicular parakeratosis,3,120,4
+,,,
+f32_inflammatory monoluclear infiltrate,1,121,85
+f32_inflammatory monoluclear infiltrate,2,122,206
+f32_inflammatory monoluclear infiltrate,3,123,62
+f32_inflammatory monoluclear infiltrate,0,124,13
+,,,
+f33_band-like infiltrate,0,125,289
+f33_band-like infiltrate,3,126,52
+f33_band-like infiltrate,1,127,3
+f33_band-like infiltrate,2,128,22
+,,,
+f34_age,"(50.0, 75.0]",129,73
+f34_age,"(-0.001, 22.0]",130,79
+f34_age,"(22.0, 33.0]",131,79
+f34_age,"(33.0, 40.0]",132,70
+f34_age,"(40.0, 50.0]",133,65
+,,,

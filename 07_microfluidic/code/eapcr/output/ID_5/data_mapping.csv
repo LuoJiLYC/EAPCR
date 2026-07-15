@@ -1,0 +1,35 @@
+﻿feature,original_value,mapped_value,count
+"f1_X,Y Gap (G)/um","(26.398999999999997, 28.0]",0,30
+"f1_X,Y Gap (G)/um","(28.0, 30.0]",1,55
+"f1_X,Y Gap (G)/um","(30.0, 32.0]",2,5
+"f1_X,Y Gap (G)/um","(32.0, 35.0]",3,18
+,,,
+f2_Pillar size (Dp)/um,"(29.599, 30.0]",4,42
+f2_Pillar size (Dp)/um,"(30.0, 31.0]",5,12
+f2_Pillar size (Dp)/um,"(34.2, 35.0]",6,40
+f2_Pillar size (Dp)/um,"(31.0, 34.2]",7,14
+,,,
+f3_Row shift angle (theta)/degree,"(1.699, 2.96]",8,22
+f3_Row shift angle (theta)/degree,"(6.2, 8.0]",9,23
+f3_Row shift angle (theta)/degree,"(5.7, 6.2]",10,15
+f3_Row shift angle (theta)/degree,"(2.96, 5.7]",11,33
+f3_Row shift angle (theta)/degree,"(8.0, 14.0]",12,15
+,,,
+f4_Row shift (delta lambda)/um,"(1.949, 2.8]",13,22
+f4_Row shift (delta lambda)/um,"(2.8, 5.0]",14,22
+f4_Row shift (delta lambda)/um,"(5.0, 6.5]",15,38
+f4_Row shift (delta lambda)/um,"(6.5, 8.0]",16,11
+f4_Row shift (delta lambda)/um,"(8.0, 17.0]",17,15
+,,,
+f5_Row shift fraction (epsilon),"(0.028999999999999998, 0.053]",18,22
+f5_Row shift fraction (epsilon),"(0.108, 0.14]",19,23
+f5_Row shift fraction (epsilon),"(0.1, 0.108]",20,15
+f5_Row shift fraction (epsilon),"(0.053, 0.1]",21,33
+f5_Row shift fraction (epsilon),"(0.14, 0.25]",22,15
+,,,
+f6_size,"(5.999, 10.0]",23,28
+f6_size,"(10.0, 13.0]",24,21
+f6_size,"(13.0, 15.2]",25,16
+f6_size,"(15.2, 18.0]",26,24
+f6_size,"(18.0, 23.0]",27,19
+,,,

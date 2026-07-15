@@ -1,0 +1,22 @@
+[
+  {
+    "file": "dev.npz",
+    "bytes": 469818,
+    "sha256": "53507b4046b673e4adb9f58475f0597bbd8c7f724e2db88e21a53d1312b5160e"
+  },
+  {
+    "file": "scaler.json",
+    "bytes": 346,
+    "sha256": "33b2b73017ab979bb6ae61ca00028c48c06187056b1b29801bd92fb214d82705"
+  },
+  {
+    "file": "test.npz",
+    "bytes": 461841,
+    "sha256": "eb090a9de9ee4da97d7dac2ba8dad3e42d02199813cf34bc52ff8cbc4f82b4b4"
+  },
+  {
+    "file": "train.npz",
+    "bytes": 3749184,
+    "sha256": "82ad415ba0a50c2c26924be2bdfd0f7c07336e32eb3164f8752425a1ae804802"
+  }
+]

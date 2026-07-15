@@ -1,0 +1,12 @@
+[
+  {
+    "file": "MASTER_MANIFEST.md",
+    "bytes": 2496,
+    "sha256": "2611f7c648382fb728c60daa54dc71fe155083145075c11dd7c34bcf2dd12aef"
+  },
+  {
+    "file": "master_price_2020_2025.npz",
+    "bytes": 4001532,
+    "sha256": "3770c736a36a19afb707e488df4c3c1a776e1ef50754ac0c9ef887d8ec2d7067"
+  }
+]

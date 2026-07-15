@@ -1,0 +1,15 @@
+feature,type_orig,max,min,n_unique_orig,n_unique_id
+Labels,number,1.0,0.0,2,2
+FAI,number,241.2846,0.3897,127,28
+NDWI,number,243.0297,62.9892,126,5
+NDVI,number,59.5341,0.0,127,13
+HourlyRelativeHumidity,number,75.0,29.0,41,29
+HourlyStationPressure,number,810.3,798.2,80,27
+HourlyWetBulbTemperature,number,17.4,4.6,59,25
+WaterTemperature(℃),number,27.85,7.94,122,20
+pH,number,9.1,2.63,56,6
+ElectricalConductivity(μS/cm),number,347.26,159.72,124,14
+Turbidity(NTU),number,251.21,0.54,115,3
+DissolvedOxygen(mg/L),number,10.1,5.6,103,25
+Cyanobacteria(10^4 cells/L),number,162136.0,0.0,128,3
+Chlorophylla(μg/L),number,39.72,0.0,116,17

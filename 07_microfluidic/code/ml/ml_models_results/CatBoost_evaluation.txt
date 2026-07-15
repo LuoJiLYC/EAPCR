@@ -1,0 +1,11 @@
+
+    Model: CatBoost   (5-Fold Cross Validation)
+    Train R²:   0.995096 +/- 0.001821
+    Test  R²:   0.703539 +/- 0.217011
+    Train MAE:  0.131776 +/- 0.022766
+    Test  MAE:  0.739483 +/- 0.162565
+    Train MSE:  0.029358 +/- 0.010468
+    Test  MSE:  1.271412 +/- 0.492438
+    Train RMSE: 0.168611 +/- 0.030472
+    Test  RMSE: 1.100347 +/- 0.246269
+    

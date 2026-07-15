@@ -1,0 +1,7 @@
+
+    Model: TabPFNRegressor   (5-Fold Cross Validation)
+    Test R²:   0.740132 +/- 0.183916
+    Test MAE:  0.701639 +/- 0.090346
+    Test MSE:  1.124293 +/- 0.452003
+    Test RMSE: 1.037657 +/- 0.218084
+    

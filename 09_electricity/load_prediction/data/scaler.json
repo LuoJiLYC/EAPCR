@@ -1,0 +1,19 @@
+{
+  "cols": [
+    "load",
+    "temp_p",
+    "precip_p",
+    "temp_f",
+    "precip_f",
+    "hour_p",
+    "dow_p",
+    "month_p",
+    "hol_p",
+    "hour_f",
+    "dow_f",
+    "month_f",
+    "hol_f"
+  ],
+  "standardized": false,
+  "note": "load/y standardized in source (as in paper); temp/precip raw; calendar integer categories"
+}

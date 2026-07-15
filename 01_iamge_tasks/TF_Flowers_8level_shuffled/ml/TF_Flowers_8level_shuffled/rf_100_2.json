@@ -1,0 +1,20 @@
+{
+    "accuracy": 0.3125,
+    "recall_per_class": [0.1811, 0.6143, 0.5833, 0.0, 0.1],
+    "precision_per_class": [0.434, 0.3233, 0.2846, 0.0, 0.3333],
+    "f1_per_class": [0.2556, 0.4236, 0.3825, 0.0, 0.1538],
+    "macro_recall": 0.2957,
+    "macro_precision": 0.275,
+    "macro_f1": 0.2431,
+    "weighted_recall": 0.3125,
+    "weighted_precision": 0.2784,
+    "weighted_f1": 0.2517,
+    "conf_matrix": [
+        [23, 27, 73, 0, 4],
+        [3, 86, 44, 0, 7],
+        [15, 54, 105, 0, 6],
+        [7, 44, 63, 0, 15],
+        [5, 55, 84, 0, 16]
+    ],
+    "num_params": 307200
+}

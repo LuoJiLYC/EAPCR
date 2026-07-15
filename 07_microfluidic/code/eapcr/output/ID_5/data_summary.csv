@@ -1,0 +1,8 @@
+ ,str_or_number,Min,Max,Unique Count,id_size
+Feature_1,0,26.4,35.0,6,4
+Feature_2,0,29.6,35.0,6,4
+Feature_3,0,1.7,14.0,10,5
+Feature_4,0,1.95,17.0,9,5
+Feature_5,0,0.03,0.25,10,5
+Feature_6,0,6.0,23.0,18,5
+label,0,-6.001770226,5.828522705,108,108

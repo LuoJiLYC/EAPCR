@@ -1,0 +1,11 @@
+
+    Model: LightGBM   (5-Fold Cross Validation)
+    Train R²:   0.833317 +/- 0.061729
+    Test  R²:   0.647424 +/- 0.154792
+    Train MAE:  0.704677 +/- 0.082518
+    Test  MAE:  0.964080 +/- 0.195384
+    Train MSE:  0.984770 +/- 0.276779
+    Test  MSE:  1.735933 +/- 0.688185
+    Train RMSE: 0.983700 +/- 0.130788
+    Test  RMSE: 1.293465 +/- 0.250761
+    

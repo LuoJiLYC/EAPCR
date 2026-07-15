@@ -1,0 +1,65 @@
+2026-06-07 12:38:03,943 - INFO - seed: 42
+2026-06-07 12:38:03,943 - INFO - epochs: 500
+2026-06-07 12:38:03,943 - INFO - batch size: 32
+2026-06-07 12:38:03,943 - INFO - learning rate: 0.0001
+2026-06-07 12:38:03,943 - INFO - dropout probability: 0.3
+2026-06-07 12:38:04,282 - INFO - Model structure：
+EAPCR(
+  (embedding): Embedding(28, 32)
+  (tanh): Tanh()
+  (conv1): Sequential(
+    (0): Conv2d(1, 2, kernel_size=(2, 2), stride=(1, 1))
+    (1): ReLU()
+    (2): Conv2d(2, 4, kernel_size=(2, 2), stride=(1, 1))
+    (3): ReLU()
+  )
+  (conv2): Sequential(
+    (0): Conv2d(1, 2, kernel_size=(2, 2), stride=(1, 1))
+    (1): ReLU()
+    (2): Conv2d(2, 4, kernel_size=(2, 2), stride=(1, 1))
+    (3): ReLU()
+  )
+  (fc): Sequential(
+    (0): Linear(in_features=128, out_features=64, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.3, inplace=False)
+    (3): Linear(in_features=64, out_features=1, bias=True)
+  )
+  (res): Sequential(
+    (0): Linear(in_features=192, out_features=128, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.3, inplace=False)
+    (3): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+2026-06-07 12:38:04,282 - INFO - Total number of parameters: 34143
+2026-06-07 12:38:09,800 - INFO - fold 1
+2026-06-07 12:38:09,800 - INFO - R2: 0.8336
+2026-06-07 12:38:09,800 - INFO - MAE: 0.6770
+2026-06-07 12:38:09,801 - INFO - MSE: 0.8922
+2026-06-07 12:38:09,801 - INFO - RMSE: 0.9446
+2026-06-07 12:38:14,685 - INFO - fold 2
+2026-06-07 12:38:14,685 - INFO - R2: 0.5867
+2026-06-07 12:38:14,685 - INFO - MAE: 0.7104
+2026-06-07 12:38:14,685 - INFO - MSE: 1.9194
+2026-06-07 12:38:14,685 - INFO - RMSE: 1.3854
+2026-06-07 12:38:19,616 - INFO - fold 3
+2026-06-07 12:38:19,616 - INFO - R2: 0.3830
+2026-06-07 12:38:19,616 - INFO - MAE: 0.8488
+2026-06-07 12:38:19,616 - INFO - MSE: 1.7145
+2026-06-07 12:38:19,616 - INFO - RMSE: 1.3094
+2026-06-07 12:38:24,593 - INFO - fold 4
+2026-06-07 12:38:24,593 - INFO - R2: 0.9187
+2026-06-07 12:38:24,593 - INFO - MAE: 0.5405
+2026-06-07 12:38:24,593 - INFO - MSE: 0.5206
+2026-06-07 12:38:24,593 - INFO - RMSE: 0.7215
+2026-06-07 12:38:29,543 - INFO - fold 5
+2026-06-07 12:38:29,543 - INFO - R2: 0.9069
+2026-06-07 12:38:29,543 - INFO - MAE: 0.5994
+2026-06-07 12:38:29,543 - INFO - MSE: 0.6834
+2026-06-07 12:38:29,543 - INFO - RMSE: 0.8267
+2026-06-07 12:38:29,543 - INFO - ========= Cross-validation Averages =========
+2026-06-07 12:38:29,543 - INFO - Mean R2: 0.725778 ± 0.209057
+2026-06-07 12:38:29,543 - INFO - Mean MAE: 0.675228 ± 0.105157
+2026-06-07 12:38:29,543 - INFO - Mean MSE: 1.146024 ± 0.564090
+2026-06-07 12:38:29,543 - INFO - Mean RMSE: 1.037516 ± 0.263790

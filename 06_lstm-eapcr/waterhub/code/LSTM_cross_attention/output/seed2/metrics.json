@@ -1,0 +1,38 @@
+{
+  "accuracy": 0.9484881546134664,
+  "recall_class1": 0.36829268292682926,
+  "precision_class1": 0.1243822075782537,
+  "f1_class1": 0.18596059113300492,
+  "recall_class0": 0.9579076581927616,
+  "precision_class0": 0.9894069529652352,
+  "f1_class0": 0.9734025430548849,
+  "recall_macro": 0.6631001705597954,
+  "precision_macro": 0.5568945802717444,
+  "f1_macro": 0.5796815670939449,
+  "recall_weighted": 0.9484881546134664,
+  "precision_weighted": 0.9755875894362193,
+  "f1_weighted": 0.9608226178566318,
+  "pr_auc_class1": 0.2413327092956384,
+  "pr_auc_class0": 0.9977266997882879,
+  "pr_auc_macro": 0.6195297045419631,
+  "confusion_matrix": [
+    [
+      72573,
+      3189
+    ],
+    [
+      777,
+      453
+    ]
+  ],
+  "wall_time_sec": 698.55,
+  "dataset": "waterhub",
+  "model": "LSTM_cross_attention",
+  "seed": 2,
+  "epochs": 100,
+  "window_size": 120,
+  "hidden_size": 128,
+  "dropout": 0.5,
+  "batch_size": 1024,
+  "learning_rate": 1e-05
+}
