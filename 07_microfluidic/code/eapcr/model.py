@@ -28,22 +28,22 @@ class EAPCR(nn.Module):
         self.tanh = nn.Tanh()
 
         self.conv1 = nn.Sequential(
-            nn.Conv2d(in_channels=1, out_channels=4, kernel_size=5, stride=2, padding=1),
+            nn.Conv2d(in_channels=1, out_channels=3, kernel_size=2, stride=1, padding=0),
             nn.ReLU(),
             # nn.MaxPool2d(kernel_size=2,stride=1),
-            nn.Dropout(dropout_prob),
-            # nn.Conv2d(in_channels=4, out_channels=4, kernel_size=3, stride=1, padding=0),
+            # nn.Dropout(dropout_prob),
+            # nn.Conv2d(in_channels=2, out_channels=4, kernel_size=2, stride=1, padding=0),
             # nn.ReLU(),
             # nn.MaxPool2d(kernel_size=2,stride=1),
             # nn.Dropout(dropout_prob),
         )
 
         self.conv2 = nn.Sequential(
-            nn.Conv2d(in_channels=1, out_channels=4, kernel_size=5, stride=2, padding=1),
+            nn.Conv2d(in_channels=1, out_channels=3, kernel_size=2, stride=1, padding=0),
             nn.ReLU(),
             # nn.MaxPool2d(kernel_size=2,stride=1),
-            nn.Dropout(dropout_prob),
-            # nn.Conv2d(in_channels=4, out_channels=4, kernel_size=3, stride=1, padding=0),
+            # nn.Dropout(dropout_prob),
+            # nn.Conv2d(in_channels=2, out_channels=4, kernel_size=2, stride=1, padding=0),
             # nn.ReLU(),
             # nn.MaxPool2d(kernel_size=2,stride=1),
             # nn.Dropout(dropout_prob),
@@ -53,18 +53,18 @@ class EAPCR(nn.Module):
         conv_out = self.conv1(dummy)
         flat_dim = conv_out.numel() * 2
         self.fc =  nn.Sequential(
-                                nn.Linear(flat_dim, 1024),
+                                nn.Linear(flat_dim, 64),
                                 nn.ReLU(),
                                 nn.Dropout(dropout_prob),
-                                nn.Linear(1024, 1)
+                                nn.Linear(64, 1)
                                 )
 
         flat_dim_2 = num_features * C.embed_dim
         self.res = nn.Sequential(
-                                nn.Linear(flat_dim_2, 1024),
+                                nn.Linear(flat_dim_2, 128),
                                 nn.ReLU(),
                                 nn.Dropout(dropout_prob),
-                                nn.Linear(1024, 1)
+                                nn.Linear(128, 1)
                                 )
 
         self.weight = nn.Parameter(torch.tensor(0.0))

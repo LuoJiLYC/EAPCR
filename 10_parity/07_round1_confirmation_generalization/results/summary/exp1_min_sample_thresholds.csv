@@ -1,0 +1,7 @@
+position_type,model_variant,min_n_success95_ge_80pct,min_n_median_acc_ge_95,min_n_success99_ge_80pct,min_n_median_acc_ge_99
+paired_adj,mlp,30000,30000,,30000
+paired_adj,full_k3_primary,30000,10000,30000,10000
+paired_adj,full_k7_sensitivity,30000,30000,,
+paired_dispersed,mlp,30000,30000,,30000
+paired_dispersed,full_k3_primary,30000,10000,,10000
+paired_dispersed,full_k7_sensitivity,30000,30000,,30000

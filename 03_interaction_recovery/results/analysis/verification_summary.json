@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "input": "D:\\working\\202507_EAPCR\\experiments\\整理2\\20260720\\03_interaction_recovery\\results\\reproduction_20260720",
+  "checks": {
+    "data_all_expected_shapes": true,
+    "data_all_values_binary": true,
+    "data_fixed_reordering_is_a_permutation": true,
+    "data_all_reordered_views_roundtrip_to_original": true,
+    "data_reordered_manifest_matches_mapping": true,
+    "data_generation_configs_match": true,
+    "data_reordered_column_layout_matches_mapping": true,
+    "original_has_10_seed_matrices": true,
+    "original_uses_final_config": true,
+    "original_aggregate_ap_within_0.03": true,
+    "original_accuracy_within_0.01": true,
+    "reordered_has_10_seed_matrices": true,
+    "reordered_uses_final_config": true,
+    "reordered_aggregate_ap_within_0.03": true,
+    "reordered_accuracy_within_0.01": true
+  },
+  "comparisons": {
+    "original": {
+      "saved_test_accuracy": 0.80916,
+      "reproduced_test_accuracy": 0.8110799999999999,
+      "absolute_accuracy_difference": 0.0019199999999999218,
+      "saved_aggregate_ap": 0.760551948051948,
+      "reproduced_aggregate_ap": 0.7609452078928823,
+      "absolute_ap_difference": 0.00039325984093430133
+    },
+    "reordered": {
+      "saved_test_accuracy": 0.8118399999999999,
+      "reproduced_test_accuracy": 0.81212,
+      "absolute_accuracy_difference": 0.000280000000000058,
+      "saved_aggregate_ap": 0.40772450081660605,
+      "reproduced_aggregate_ap": 0.3972290955263091,
+      "absolute_ap_difference": 0.010495405290296966
+    }
+  },
+  "note": "Statistical reproduction; bitwise identity is not expected."
+}

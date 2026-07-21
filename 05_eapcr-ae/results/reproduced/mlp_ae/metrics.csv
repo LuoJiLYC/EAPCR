@@ -1,0 +1,2 @@
+Model,Target_Class,Precision,Recall,F1
+MLP-AE,1,0.333333,0.882353,0.483871

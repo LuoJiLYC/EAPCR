@@ -1,0 +1,2 @@
+Model,Target_Class,Precision,Recall,F1
+EAPCR-AE,1,0.612903,0.558824,0.584615

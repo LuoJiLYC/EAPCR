@@ -1,0 +1,45 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local reruns and temporary workspaces
+work/
+**/results/reproduction_new/
+**/results/analysis_new/
+**/data/generated/
+
+# Technical reports are archived outside this GitHub release.
+报告/
+REPORT_AUDIT.md
+**/report/
+**/experiment_report.md
+**/report.md
+**/REPORT.md
+**/实验报告.md
+**/*experiment_audit*.md
+*.html
+
+# Local logs and editor/OS files
+*.log
+.DS_Store
+Thumbs.db
+# Reports are maintained in 20260720/报告, outside the GitHub release.
+报告/
+REPORT_AUDIT.md
+**/report/
+**/report.md
+**/REPORT.md
+**/experiment_report.md
+**/EXPERIMENT_REPORT.*
+**/*实验报告*.md
+**/LSTM_EAPCR_experiment_audit_*.md
+
+# Generated caches, logs, and scratch work are not release artifacts.
+**/__pycache__/
+*.py[cod]
+*.log
+**/catboost_info/
+**/work/
+**/tmp/

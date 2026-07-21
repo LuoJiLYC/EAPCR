@@ -1,0 +1,96 @@
+{
+  "figure": "fig_task_science_rank2",
+  "source": "results/results.csv",
+  "sample_definition": "22 scientific datasets; 10 models per dataset",
+  "score_definition": "arithmetic mean across five outer folds",
+  "ranking_definition": "descending Accuracy for classification and descending R2 for regression; minimum rank for ties",
+  "uncertainty": "fold standard deviations are reported in the result tables, not encoded in this rank figure",
+  "visual_contract": {
+    "role": "cross-task comparison",
+    "direction": "rank 1 is outermost; rank 10 is nearest the centre",
+    "style": "low-saturation blue fill, black keyline, quiet grey grid"
+  },
+  "updated_tasks": {
+    "BandgapReg": "mlp_hidden=256",
+    "Coercive": "global_bins=5, batch_size=32, cnn_kernel_size=5"
+  },
+  "overall_rank_summary": [
+    {
+      "model": "DT",
+      "mean_rank": 8.590909090909092,
+      "median_rank": 9.5,
+      "wins": 0,
+      "top3": 0
+    },
+    {
+      "model": "RF",
+      "mean_rank": 4.590909090909091,
+      "median_rank": 4.0,
+      "wins": 2,
+      "top3": 6
+    },
+    {
+      "model": "GBDT",
+      "mean_rank": 6.7272727272727275,
+      "median_rank": 7.0,
+      "wins": 0,
+      "top3": 2
+    },
+    {
+      "model": "CatBoost",
+      "mean_rank": 2.772727272727273,
+      "median_rank": 2.5,
+      "wins": 7,
+      "top3": 14
+    },
+    {
+      "model": "XGBoost",
+      "mean_rank": 4.954545454545454,
+      "median_rank": 5.0,
+      "wins": 0,
+      "top3": 8
+    },
+    {
+      "model": "LightGBM",
+      "mean_rank": 5.409090909090909,
+      "median_rank": 6.0,
+      "wins": 1,
+      "top3": 4
+    },
+    {
+      "model": "SVM",
+      "mean_rank": 7.136363636363637,
+      "median_rank": 8.0,
+      "wins": 0,
+      "top3": 3
+    },
+    {
+      "model": "LogReg/LinearReg",
+      "mean_rank": 8.045454545454545,
+      "median_rank": 9.0,
+      "wins": 1,
+      "top3": 1
+    },
+    {
+      "model": "TabPFN",
+      "mean_rank": 2.3181818181818183,
+      "median_rank": 2.0,
+      "wins": 10,
+      "top3": 18
+    },
+    {
+      "model": "EAPCR",
+      "mean_rank": 2.8636363636363638,
+      "median_rank": 2.0,
+      "wins": 5,
+      "top3": 15
+    }
+  ],
+  "outputs": [
+    "png",
+    "pdf",
+    "svg",
+    "source-score csv",
+    "rank csv"
+  ]
+}

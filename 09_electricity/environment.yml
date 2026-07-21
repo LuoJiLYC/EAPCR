@@ -1,0 +1,10 @@
+name: eapcr310
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - numpy==2.2.6
+      - pandas==2.3.3
+      - torch==2.11.0

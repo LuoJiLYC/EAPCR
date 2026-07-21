@@ -1,0 +1,1549 @@
+{
+  "orders": [
+    {
+      "name": "generation_order",
+      "directory": "D:\\working\\202507_EAPCR\\experiments\\\u6574\u74062\\20260720\\03_interaction_recovery\\results\\reproduction_20260720\\original",
+      "config": {
+        "N": 60,
+        "K_int": 8,
+        "K_add": 0,
+        "K_spur": 8,
+        "rho": 0.05,
+        "beta_int": 1.2,
+        "beta_add": 0.0,
+        "n_train": 20000,
+        "n_test": 5000,
+        "emb_dim": 32,
+        "hidden": 256,
+        "batch_size": 256,
+        "learning_rate": 0.0005,
+        "variant": "full",
+        "top_k": 8,
+        "truth_definition": "eight injected positive XOR pairs",
+        "permutation_rule": "generator_matrix_auto_transpose",
+        "epochs": 20,
+        "cnn_channels": [
+          32,
+          64
+        ],
+        "cnn_pool": 8,
+        "weight_decay": 1e-05,
+        "data_dir": "/mnt/data/luyuchao/06_EAPCR/101_fuxian/GIU/03_interaction_recovery/data/original_csv",
+        "feature_order_seed": null,
+        "feature_order": null
+      },
+      "positive_pairs": [
+        [
+          0,
+          59
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          6,
+          53
+        ],
+        [
+          7,
+          52
+        ]
+      ],
+      "trap_pairs": [
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "per_seed": [
+        {
+          "order": "generation_order",
+          "seed": 0,
+          "test_accuracy": 0.793,
+          "upper_average_precision": 0.11851081289000526,
+          "upper_target_vs_trap_auroc": 0.75,
+          "upper_mean_target_giu": 0.00017674744427204132,
+          "upper_mean_trap_giu": 0.00011393517050892115,
+          "upper_target_trap_mean_ratio": 1.5512983697746838,
+          "upper_top8_true_positive": 1,
+          "lower_average_precision": 0.03803916449323013,
+          "lower_target_vs_trap_auroc": 0.359375,
+          "lower_mean_target_giu": 0.00012955984850414098,
+          "lower_mean_trap_giu": 0.00013329798271879555,
+          "lower_target_trap_mean_ratio": 0.9719565582360503,
+          "lower_top8_true_positive": 1,
+          "symmetric_mean_average_precision": 0.07382970826208438,
+          "symmetric_mean_target_vs_trap_auroc": 0.59375,
+          "symmetric_mean_mean_target_giu": 0.00015315364638809114,
+          "symmetric_mean_mean_trap_giu": 0.00012361657661385834,
+          "symmetric_mean_target_trap_mean_ratio": 1.2389410108424128,
+          "symmetric_mean_top8_true_positive": 1,
+          "upper_target_ranks": {
+            "0-59": 101,
+            "1-58": 19,
+            "2-57": 2,
+            "3-56": 98,
+            "4-55": 14,
+            "5-54": 593,
+            "6-53": 512,
+            "7-52": 201
+          }
+        },
+        {
+          "order": "generation_order",
+          "seed": 1,
+          "test_accuracy": 0.808,
+          "upper_average_precision": 0.1772553204428317,
+          "upper_target_vs_trap_auroc": 0.921875,
+          "upper_mean_target_giu": 0.005544563518464565,
+          "upper_mean_trap_giu": 0.0015214800924062727,
+          "upper_target_trap_mean_ratio": 3.644190644448068,
+          "upper_top8_true_positive": 1,
+          "lower_average_precision": 0.15847128214613124,
+          "lower_target_vs_trap_auroc": 0.8125,
+          "lower_mean_target_giu": 0.0033020197197794914,
+          "lower_mean_trap_giu": 0.0015602089859545229,
+          "lower_target_trap_mean_ratio": 2.1163957838361163,
+          "lower_top8_true_positive": 1,
+          "symmetric_mean_average_precision": 0.1814182987923845,
+          "symmetric_mean_target_vs_trap_auroc": 0.859375,
+          "symmetric_mean_mean_target_giu": 0.004423291619122028,
+          "symmetric_mean_mean_trap_giu": 0.0015408445391803978,
+          "symmetric_mean_target_trap_mean_ratio": 2.870692991177412,
+          "symmetric_mean_top8_true_positive": 1,
+          "upper_target_ranks": {
+            "0-59": 1,
+            "1-58": 16,
+            "2-57": 191,
+            "3-56": 286,
+            "4-55": 273,
+            "5-54": 33,
+            "6-53": 435,
+            "7-52": 36
+          }
+        },
+        {
+          "order": "generation_order",
+          "seed": 2,
+          "test_accuracy": 0.7898,
+          "upper_average_precision": 0.10343642403273061,
+          "upper_target_vs_trap_auroc": 0.921875,
+          "upper_mean_target_giu": 0.002694886304438114,
+          "upper_mean_trap_giu": 0.001186593731492758,
+          "upper_target_trap_mean_ratio": 2.2711111924092364,
+          "upper_top8_true_positive": 1,
+          "lower_average_precision": 0.08346102421092429,
+          "lower_target_vs_trap_auroc": 0.890625,
+          "lower_mean_target_giu": 0.002988519513607025,
+          "lower_mean_trap_giu": 0.0013010257102549075,
+          "lower_target_trap_mean_ratio": 2.2970487747080672,
+          "lower_top8_true_positive": 1,
+          "symmetric_mean_average_precision": 0.11129622093620535,
+          "symmetric_mean_target_vs_trap_auroc": 0.90625,
+          "symmetric_mean_mean_target_giu": 0.0028417029090225697,
+          "symmetric_mean_mean_trap_giu": 0.0012438097208738326,
+          "symmetric_mean_target_trap_mean_ratio": 2.284676555690415,
+          "symmetric_mean_top8_true_positive": 1,
+          "upper_target_ranks": {
+            "0-59": 1179,
+            "1-58": 404,
+            "2-57": 9,
+            "3-56": 5,
+            "4-55": 99,
+            "5-54": 1083,
+            "6-53": 136,
+            "7-52": 10
+          }
+        },
+        {
+          "order": "generation_order",
+          "seed": 3,
+          "test_accuracy": 0.81,
+          "upper_average_precision": 0.15231715879401905,
+          "upper_target_vs_trap_auroc": 0.921875,
+          "upper_mean_target_giu": 0.002665134847909212,
+          "upper_mean_trap_giu": 0.0011215194668620825,
+          "upper_target_trap_mean_ratio": 2.376360755791123,
+          "upper_top8_true_positive": 1,
+          "lower_average_precision": 0.3906056844225293,
+          "lower_target_vs_trap_auroc": 1.0,
+          "lower_mean_target_giu": 0.004254171919822693,
+          "lower_mean_trap_giu": 0.0011794886372983456,
+          "lower_target_trap_mean_ratio": 3.6067934741307854,
+          "lower_top8_true_positive": 3,
+          "symmetric_mean_average_precision": 0.34304449326508146,
+          "symmetric_mean_target_vs_trap_auroc": 0.96875,
+          "symmetric_mean_mean_target_giu": 0.0034596533838659525,
+          "symmetric_mean_mean_trap_giu": 0.001150504052080214,
+          "symmetric_mean_target_trap_mean_ratio": 3.007076226813442,
+          "symmetric_mean_top8_true_positive": 3,
+          "upper_target_ranks": {
+            "0-59": 728,
+            "1-58": 2,
+            "2-57": 29,
+            "3-56": 57,
+            "4-55": 19,
+            "5-54": 20,
+            "6-53": 165,
+            "7-52": 30
+          }
+        },
+        {
+          "order": "generation_order",
+          "seed": 4,
+          "test_accuracy": 0.8154,
+          "upper_average_precision": 0.1688640729454356,
+          "upper_target_vs_trap_auroc": 0.953125,
+          "upper_mean_target_giu": 0.00014305361597798767,
+          "upper_mean_trap_giu": 5.127827120013535e-05,
+          "upper_target_trap_mean_ratio": 2.789751148529756,
+          "upper_top8_true_positive": 1,
+          "lower_average_precision": 0.10922586958794014,
+          "lower_target_vs_trap_auroc": 0.9375,
+          "lower_mean_target_giu": 0.00011926966891624034,
+          "lower_mean_trap_giu": 5.0423899828456336e-05,
+          "lower_target_trap_mean_ratio": 2.3653400335879233,
+          "lower_top8_true_positive": 1,
+          "symmetric_mean_average_precision": 0.20682313123739524,
+          "symmetric_mean_target_vs_trap_auroc": 0.9375,
+          "symmetric_mean_mean_target_giu": 0.00013116164244711398,
+          "symmetric_mean_mean_trap_giu": 5.0851085514295845e-05,
+          "symmetric_mean_target_trap_mean_ratio": 2.579328270340679,
+          "symmetric_mean_top8_true_positive": 2,
+          "upper_target_ranks": {
+            "0-59": 1250,
+            "1-58": 345,
+            "2-57": 164,
+            "3-56": 32,
+            "4-55": 64,
+            "5-54": 1,
+            "6-53": 35,
+            "7-52": 65
+          }
+        },
+        {
+          "order": "generation_order",
+          "seed": 5,
+          "test_accuracy": 0.8164,
+          "upper_average_precision": 0.6974972943722944,
+          "upper_target_vs_trap_auroc": 1.0,
+          "upper_mean_target_giu": 0.05645033369064331,
+          "upper_mean_trap_giu": 0.0018052917856723068,
+          "upper_target_trap_mean_ratio": 31.269368275328095,
+          "upper_top8_true_positive": 5,
+          "lower_average_precision": 0.6950077901164857,
+          "lower_target_vs_trap_auroc": 1.0,
+          "lower_mean_target_giu": 0.058402228116989134,
+          "lower_mean_trap_giu": 0.0018548835128545762,
+          "lower_target_trap_mean_ratio": 31.48565810856739,
+          "lower_top8_true_positive": 5,
+          "symmetric_mean_average_precision": 0.6982571727917473,
+          "symmetric_mean_target_vs_trap_auroc": 1.0,
+          "symmetric_mean_mean_target_giu": 0.057426280903816226,
+          "symmetric_mean_mean_trap_giu": 0.0018300876492634414,
+          "symmetric_mean_target_trap_mean_ratio": 31.378978447779428,
+          "symmetric_mean_top8_true_positive": 5,
+          "upper_target_ranks": {
+            "0-59": 55,
+            "1-58": 8,
+            "2-57": 1,
+            "3-56": 4,
+            "4-55": 3,
+            "5-54": 2,
+            "6-53": 9,
+            "7-52": 49
+          }
+        },
+        {
+          "order": "generation_order",
+          "seed": 6,
+          "test_accuracy": 0.8126,
+          "upper_average_precision": 0.28354360375228316,
+          "upper_target_vs_trap_auroc": 1.0,
+          "upper_mean_target_giu": 0.0018723066598176955,
+          "upper_mean_trap_giu": 0.00047837776839733127,
+          "upper_target_trap_mean_ratio": 3.913866369849111,
+          "upper_top8_true_positive": 3,
+          "lower_average_precision": 0.35001981147814476,
+          "lower_target_vs_trap_auroc": 1.0,
+          "lower_mean_target_giu": 0.0019265698812901974,
+          "lower_mean_trap_giu": 0.000556759562715888,
+          "lower_target_trap_mean_ratio": 3.460326522078719,
+          "lower_top8_true_positive": 4,
+          "symmetric_mean_average_precision": 0.3407243928273064,
+          "symmetric_mean_target_vs_trap_auroc": 1.0,
+          "symmetric_mean_mean_target_giu": 0.0018994382705539467,
+          "symmetric_mean_mean_trap_giu": 0.0005175686655566095,
+          "symmetric_mean_target_trap_mean_ratio": 3.6699251654030514,
+          "symmetric_mean_top8_true_positive": 4,
+          "upper_target_ranks": {
+            "0-59": 147,
+            "1-58": 3,
+            "2-57": 16,
+            "3-56": 8,
+            "4-55": 6,
+            "5-54": 18,
+            "6-53": 11,
+            "7-52": 43
+          }
+        },
+        {
+          "order": "generation_order",
+          "seed": 7,
+          "test_accuracy": 0.8198,
+          "upper_average_precision": 0.2452927421287982,
+          "upper_target_vs_trap_auroc": 0.984375,
+          "upper_mean_target_giu": 4.518895621877163e-05,
+          "upper_mean_trap_giu": 1.730034474749118e-05,
+          "upper_target_trap_mean_ratio": 2.6120263425798322,
+          "upper_top8_true_positive": 2,
+          "lower_average_precision": 0.22219948824363087,
+          "lower_target_vs_trap_auroc": 0.984375,
+          "lower_mean_target_giu": 5.184533265419304e-05,
+          "lower_mean_trap_giu": 1.8337694485671818e-05,
+          "lower_target_trap_mean_ratio": 2.8272546852536564,
+          "lower_top8_true_positive": 1,
+          "symmetric_mean_average_precision": 0.34471956756497263,
+          "symmetric_mean_target_vs_trap_auroc": 0.984375,
+          "symmetric_mean_mean_target_giu": 4.851714443648234e-05,
+          "symmetric_mean_mean_trap_giu": 1.7819019616581498e-05,
+          "symmetric_mean_target_trap_mean_ratio": 2.7227729402470557,
+          "symmetric_mean_top8_true_positive": 3,
+          "upper_target_ranks": {
+            "0-59": 53,
+            "1-58": 106,
+            "2-57": 1,
+            "3-56": 426,
+            "4-55": 77,
+            "5-54": 15,
+            "6-53": 38,
+            "7-52": 5
+          }
+        },
+        {
+          "order": "generation_order",
+          "seed": 8,
+          "test_accuracy": 0.8224,
+          "upper_average_precision": 0.48106346635904584,
+          "upper_target_vs_trap_auroc": 1.0,
+          "upper_mean_target_giu": 0.004211160191893578,
+          "upper_mean_trap_giu": 0.00136968776807189,
+          "upper_target_trap_mean_ratio": 3.0745402638869694,
+          "upper_top8_true_positive": 4,
+          "lower_average_precision": 0.5041551264570254,
+          "lower_target_vs_trap_auroc": 0.984375,
+          "lower_mean_target_giu": 0.006896566404402256,
+          "lower_mean_trap_giu": 0.0012291536524891853,
+          "lower_target_trap_mean_ratio": 5.6108252946490955,
+          "lower_top8_true_positive": 4,
+          "symmetric_mean_average_precision": 0.5284312453237068,
+          "symmetric_mean_target_vs_trap_auroc": 1.0,
+          "symmetric_mean_mean_target_giu": 0.005553863298147917,
+          "symmetric_mean_mean_trap_giu": 0.0012994207102805374,
+          "symmetric_mean_target_trap_mean_ratio": 4.274107111117688,
+          "symmetric_mean_top8_true_positive": 4,
+          "upper_target_ranks": {
+            "0-59": 1,
+            "1-58": 2,
+            "2-57": 391,
+            "3-56": 397,
+            "4-55": 44,
+            "5-54": 3,
+            "6-53": 6,
+            "7-52": 199
+          }
+        },
+        {
+          "order": "generation_order",
+          "seed": 9,
+          "test_accuracy": 0.8234,
+          "upper_average_precision": 0.37573148393935524,
+          "upper_target_vs_trap_auroc": 0.875,
+          "upper_mean_target_giu": 0.003924263715744019,
+          "upper_mean_trap_giu": 0.0013565430939197541,
+          "upper_target_trap_mean_ratio": 2.892841173516943,
+          "upper_top8_true_positive": 2,
+          "lower_average_precision": 0.3572808700727831,
+          "lower_target_vs_trap_auroc": 0.921875,
+          "lower_mean_target_giu": 0.0036214811220765114,
+          "lower_mean_trap_giu": 0.0011380825668573379,
+          "lower_target_trap_mean_ratio": 3.1820899709179824,
+          "lower_top8_true_positive": 2,
+          "symmetric_mean_average_precision": 0.37565552123868456,
+          "symmetric_mean_target_vs_trap_auroc": 0.890625,
+          "symmetric_mean_mean_target_giu": 0.0037728724189102646,
+          "symmetric_mean_mean_trap_giu": 0.001247312830388546,
+          "symmetric_mean_target_trap_mean_ratio": 3.0248004566199844,
+          "symmetric_mean_top8_true_positive": 2,
+          "upper_target_ranks": {
+            "0-59": 673,
+            "1-58": 82,
+            "2-57": 9,
+            "3-56": 1,
+            "4-55": 2,
+            "5-54": 16,
+            "6-53": 15,
+            "7-52": 818
+          }
+        }
+      ],
+      "seed_summary": {
+        "upper": {
+          "average_precision": {
+            "mean": 0.2803512379656799,
+            "sd": 0.18902526810366135,
+            "ci95_half_width": 0.11715907497618318,
+            "min": 0.10343642403273061,
+            "max": 0.6974972943722944
+          },
+          "target_vs_trap_auroc": {
+            "mean": 0.9328125,
+            "sd": 0.07726962286730509,
+            "ci95_half_width": 0.04789220843177126,
+            "min": 0.75,
+            "max": 1.0
+          },
+          "mean_target_giu": {
+            "mean": 0.007772763894537929,
+            "sd": 0.017205561513272672,
+            "ci95_half_width": 0.010664117509598704,
+            "min": 4.518895621877163e-05,
+            "max": 0.05645033369064331
+          },
+          "mean_trap_giu": {
+            "mean": 0.0009022007493278943,
+            "sd": 0.0006717421631154639,
+            "ci95_half_width": 0.0004163501062193901,
+            "min": 1.730034474749118e-05,
+            "max": 0.0018052917856723068
+          },
+          "target_trap_mean_ratio": {
+            "mean": 5.639535453611381,
+            "sd": 9.030605679966223,
+            "ci95_half_width": 5.597227389511184,
+            "min": 1.5512983697746838,
+            "max": 31.269368275328095
+          },
+          "top8_true_positive": {
+            "mean": 2.1,
+            "sd": 1.449137674618944,
+            "ci95_half_width": 0.8981848362113446,
+            "min": 1.0,
+            "max": 5.0
+          }
+        },
+        "lower": {
+          "average_precision": {
+            "mean": 0.2908466111228825,
+            "sd": 0.20786100273310126,
+            "ci95_half_width": 0.12883358425116456,
+            "min": 0.03803916449323013,
+            "max": 0.6950077901164857
+          },
+          "target_vs_trap_auroc": {
+            "mean": 0.8890625,
+            "sd": 0.19577376088584725,
+            "ci95_half_width": 0.1213418341373063,
+            "min": 0.359375,
+            "max": 1.0
+          },
+          "mean_target_giu": {
+            "mean": 0.008169223152804187,
+            "sd": 0.017782056704580707,
+            "ci95_half_width": 0.011021432931073612,
+            "min": 5.184533265419304e-05,
+            "max": 0.058402228116989134
+          },
+          "mean_trap_giu": {
+            "mean": 0.0009021662205457685,
+            "sd": 0.0006630188877343408,
+            "ci95_half_width": 0.0004109433641225905,
+            "min": 1.8337694485671818e-05,
+            "max": 0.0018548835128545762
+          },
+          "target_trap_mean_ratio": {
+            "mean": 5.792368920596578,
+            "sd": 9.108662736033796,
+            "ci95_half_width": 5.645607654096901,
+            "min": 0.9719565582360503,
+            "max": 31.48565810856739
+          },
+          "top8_true_positive": {
+            "mean": 2.3,
+            "sd": 1.567021236472421,
+            "ci95_half_width": 0.9712498248248089,
+            "min": 1.0,
+            "max": 5.0
+          }
+        },
+        "symmetric_mean": {
+          "average_precision": {
+            "mean": 0.3204199752239569,
+            "sd": 0.19071806523385593,
+            "ci95_half_width": 0.1182082815075934,
+            "min": 0.07382970826208438,
+            "max": 0.6982571727917473
+          },
+          "target_vs_trap_auroc": {
+            "mean": 0.9140625,
+            "sd": 0.1233066729349137,
+            "ci95_half_width": 0.07642626768566624,
+            "min": 0.59375,
+            "max": 1.0
+          },
+          "mean_target_giu": {
+            "mean": 0.007970993523671059,
+            "sd": 0.017482534743452058,
+            "ci95_half_width": 0.01083578729621785,
+            "min": 4.851714443648234e-05,
+            "max": 0.057426280903816226
+          },
+          "mean_trap_giu": {
+            "mean": 0.0009021834849368314,
+            "sd": 0.0006654271560158377,
+            "ci95_half_width": 0.0004124360242678994,
+            "min": 1.7819019616581498e-05,
+            "max": 0.0018300876492634414
+          },
+          "target_trap_mean_ratio": {
+            "mean": 5.7051299176031565,
+            "sd": 9.056277804585699,
+            "ci95_half_width": 5.613139137201137,
+            "min": 1.2389410108424128,
+            "max": 31.378978447779428
+          },
+          "top8_true_positive": {
+            "mean": 2.6,
+            "sd": 1.4298407059684812,
+            "ci95_half_width": 0.8862244511283685,
+            "min": 1.0,
+            "max": 5.0
+          }
+        }
+      },
+      "aggregate_mean_matrix": {
+        "upper": {
+          "average_precision": 0.7609452078928823,
+          "target_vs_trap_auroc": 1.0,
+          "mean_target_giu": 0.007772763894537929,
+          "mean_trap_giu": 0.0009022007493278944,
+          "target_trap_mean_ratio": 8.615337440497285,
+          "top8_true_positive": 6,
+          "top8_pairs": [
+            [
+              1,
+              58
+            ],
+            [
+              2,
+              57
+            ],
+            [
+              2,
+              58
+            ],
+            [
+              3,
+              56
+            ],
+            [
+              4,
+              55
+            ],
+            [
+              4,
+              56
+            ],
+            [
+              5,
+              54
+            ],
+            [
+              6,
+              53
+            ]
+          ],
+          "target_ranks": {
+            "0-59": 22,
+            "1-58": 6,
+            "2-57": 1,
+            "3-56": 4,
+            "4-55": 3,
+            "5-54": 2,
+            "6-53": 8,
+            "7-52": 43
+          }
+        },
+        "lower": {
+          "average_precision": 0.7724038461538462,
+          "target_vs_trap_auroc": 1.0,
+          "mean_target_giu": 0.008169223152804187,
+          "mean_trap_giu": 0.0009021662205457686,
+          "target_trap_mean_ratio": 9.055119740410069,
+          "top8_true_positive": 6,
+          "top8_pairs": [
+            [
+              1,
+              58
+            ],
+            [
+              2,
+              56
+            ],
+            [
+              2,
+              57
+            ],
+            [
+              2,
+              58
+            ],
+            [
+              3,
+              56
+            ],
+            [
+              4,
+              55
+            ],
+            [
+              5,
+              54
+            ],
+            [
+              6,
+              53
+            ]
+          ],
+          "target_ranks": {
+            "0-59": 26,
+            "1-58": 3,
+            "2-57": 1,
+            "3-56": 4,
+            "4-55": 5,
+            "5-54": 2,
+            "6-53": 8,
+            "7-52": 50
+          }
+        },
+        "symmetric_mean": {
+          "average_precision": 0.7754891304347826,
+          "target_vs_trap_auroc": 1.0,
+          "mean_target_giu": 0.00797099352367106,
+          "mean_trap_giu": 0.0009021834849368316,
+          "target_trap_mean_ratio": 8.835224382565963,
+          "top8_true_positive": 6,
+          "top8_pairs": [
+            [
+              1,
+              58
+            ],
+            [
+              2,
+              57
+            ],
+            [
+              2,
+              58
+            ],
+            [
+              3,
+              56
+            ],
+            [
+              4,
+              55
+            ],
+            [
+              4,
+              56
+            ],
+            [
+              5,
+              54
+            ],
+            [
+              6,
+              53
+            ]
+          ],
+          "target_ranks": {
+            "0-59": 25,
+            "1-58": 3,
+            "2-57": 1,
+            "3-56": 4,
+            "4-55": 5,
+            "5-54": 2,
+            "6-53": 8,
+            "7-52": 46
+          }
+        }
+      },
+      "stability_upper_convention": {
+        "pairwise_all_pair_spearman": {
+          "mean": 0.1376954553342364,
+          "sd": 0.06718260567810579,
+          "ci95_half_width": 0.019629383431702896,
+          "min": -0.010001656504412352,
+          "max": 0.30764774474517276
+        },
+        "pairwise_top8_jaccard": {
+          "mean": 0.04131868131868131,
+          "sd": 0.06851381950653629,
+          "ci95_half_width": 0.020018336887796122,
+          "min": 0.0,
+          "max": 0.3333333333333333
+        },
+        "pairwise_comparisons": 45
+      }
+    },
+    {
+      "name": "fixed_reordered_layout",
+      "directory": "D:\\working\\202507_EAPCR\\experiments\\\u6574\u74062\\20260720\\03_interaction_recovery\\results\\reproduction_20260720\\reordered",
+      "config": {
+        "N": 60,
+        "K_int": 8,
+        "K_add": 0,
+        "K_spur": 8,
+        "rho": 0.05,
+        "beta_int": 1.2,
+        "beta_add": 0.0,
+        "n_train": 20000,
+        "n_test": 5000,
+        "emb_dim": 32,
+        "hidden": 256,
+        "batch_size": 256,
+        "learning_rate": 0.0005,
+        "variant": "full",
+        "top_k": 8,
+        "truth_definition": "eight injected positive XOR pairs",
+        "permutation_rule": "generator_matrix_auto_transpose",
+        "epochs": 20,
+        "cnn_channels": [
+          32,
+          64
+        ],
+        "cnn_pool": 8,
+        "weight_decay": 1e-05,
+        "data_dir": "/mnt/data/luyuchao/06_EAPCR/101_fuxian/GIU/03_interaction_recovery/data/original_csv",
+        "feature_order_seed": 20260714,
+        "feature_order": [
+          32,
+          20,
+          33,
+          7,
+          11,
+          38,
+          15,
+          37,
+          1,
+          54,
+          9,
+          45,
+          31,
+          23,
+          21,
+          49,
+          19,
+          53,
+          6,
+          51,
+          34,
+          47,
+          4,
+          43,
+          50,
+          14,
+          18,
+          16,
+          44,
+          24,
+          36,
+          28,
+          55,
+          41,
+          56,
+          59,
+          40,
+          58,
+          42,
+          57,
+          17,
+          35,
+          0,
+          46,
+          2,
+          12,
+          27,
+          5,
+          39,
+          26,
+          48,
+          8,
+          10,
+          22,
+          29,
+          52,
+          30,
+          25,
+          3,
+          13
+        ]
+      },
+      "positive_pairs": [
+        [
+          3,
+          55
+        ],
+        [
+          8,
+          37
+        ],
+        [
+          9,
+          47
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          22,
+          32
+        ],
+        [
+          34,
+          58
+        ],
+        [
+          35,
+          42
+        ],
+        [
+          39,
+          44
+        ]
+      ],
+      "trap_pairs": [
+        [
+          1,
+          14
+        ],
+        [
+          4,
+          52
+        ],
+        [
+          6,
+          25
+        ],
+        [
+          10,
+          51
+        ],
+        [
+          13,
+          53
+        ],
+        [
+          16,
+          26
+        ],
+        [
+          27,
+          40
+        ],
+        [
+          45,
+          59
+        ]
+      ],
+      "per_seed": [
+        {
+          "order": "fixed_reordered_layout",
+          "seed": 0,
+          "test_accuracy": 0.8082,
+          "upper_average_precision": 0.012869237913279227,
+          "upper_target_vs_trap_auroc": 0.6875,
+          "upper_mean_target_giu": 0.0002499211834743619,
+          "upper_mean_trap_giu": 0.0001863860814832151,
+          "upper_target_trap_mean_ratio": 1.3408790049353958,
+          "upper_top8_true_positive": 0,
+          "lower_average_precision": 0.01861704956581228,
+          "lower_target_vs_trap_auroc": 0.65625,
+          "lower_mean_target_giu": 0.00021128585394471886,
+          "lower_mean_trap_giu": 0.00017534466381184758,
+          "lower_target_trap_mean_ratio": 1.2049745304495423,
+          "lower_top8_true_positive": 0,
+          "symmetric_mean_average_precision": 0.015344338088706326,
+          "symmetric_mean_target_vs_trap_auroc": 0.703125,
+          "symmetric_mean_mean_target_giu": 0.0002306035187095404,
+          "symmetric_mean_mean_trap_giu": 0.00018086537264753135,
+          "symmetric_mean_target_trap_mean_ratio": 1.2750009320892135,
+          "symmetric_mean_top8_true_positive": 0,
+          "upper_target_ranks": {
+            "3-55": 49,
+            "8-37": 270,
+            "9-47": 1040,
+            "17-18": 711,
+            "22-32": 536,
+            "34-58": 245,
+            "35-42": 88,
+            "39-44": 959
+          }
+        },
+        {
+          "order": "fixed_reordered_layout",
+          "seed": 1,
+          "test_accuracy": 0.7978,
+          "upper_average_precision": 0.19866826460358716,
+          "upper_target_vs_trap_auroc": 0.53125,
+          "upper_mean_target_giu": 0.0019817765954881906,
+          "upper_mean_trap_giu": 0.0013275329798460005,
+          "upper_target_trap_mean_ratio": 1.4928266382629471,
+          "upper_top8_true_positive": 2,
+          "lower_average_precision": 0.19458455594180646,
+          "lower_target_vs_trap_auroc": 0.625,
+          "lower_mean_target_giu": 0.0021588765293359758,
+          "lower_mean_trap_giu": 0.0013862440906465053,
+          "lower_target_trap_mean_ratio": 1.5573567049996073,
+          "lower_top8_true_positive": 2,
+          "symmetric_mean_average_precision": 0.2210803969329687,
+          "symmetric_mean_target_vs_trap_auroc": 0.65625,
+          "symmetric_mean_mean_target_giu": 0.002070326562412083,
+          "symmetric_mean_mean_trap_giu": 0.0013568885352462532,
+          "symmetric_mean_target_trap_mean_ratio": 1.525789708315891,
+          "symmetric_mean_top8_true_positive": 2,
+          "upper_target_ranks": {
+            "3-55": 70,
+            "8-37": 1102,
+            "9-47": 1585,
+            "17-18": 849,
+            "22-32": 159,
+            "34-58": 1414,
+            "35-42": 1,
+            "39-44": 4
+          }
+        },
+        {
+          "order": "fixed_reordered_layout",
+          "seed": 2,
+          "test_accuracy": 0.8058,
+          "upper_average_precision": 0.19998010703497263,
+          "upper_target_vs_trap_auroc": 0.71875,
+          "upper_mean_target_giu": 0.0029927544943988325,
+          "upper_mean_trap_giu": 0.0014317689642310144,
+          "upper_target_trap_mean_ratio": 2.090249592750541,
+          "upper_top8_true_positive": 2,
+          "lower_average_precision": 0.18980550721219885,
+          "lower_target_vs_trap_auroc": 0.75,
+          "lower_mean_target_giu": 0.00317953022941947,
+          "lower_mean_trap_giu": 0.0012286909066140652,
+          "lower_target_trap_mean_ratio": 2.5877380652053446,
+          "lower_top8_true_positive": 2,
+          "symmetric_mean_average_precision": 0.19604081424255523,
+          "symmetric_mean_target_vs_trap_auroc": 0.71875,
+          "symmetric_mean_mean_target_giu": 0.003086142361909151,
+          "symmetric_mean_mean_trap_giu": 0.0013302299354225398,
+          "symmetric_mean_target_trap_mean_ratio": 2.320006699388054,
+          "symmetric_mean_top8_true_positive": 2,
+          "upper_target_ranks": {
+            "3-55": 1611,
+            "8-37": 477,
+            "9-47": 1588,
+            "17-18": 45,
+            "22-32": 641,
+            "34-58": 1,
+            "35-42": 788,
+            "39-44": 4
+          }
+        },
+        {
+          "order": "fixed_reordered_layout",
+          "seed": 3,
+          "test_accuracy": 0.8022,
+          "upper_average_precision": 0.1420681511382263,
+          "upper_target_vs_trap_auroc": 0.71875,
+          "upper_mean_target_giu": 0.002185845123231411,
+          "upper_mean_trap_giu": 0.0009677563995122909,
+          "upper_target_trap_mean_ratio": 2.2586728688446054,
+          "upper_top8_true_positive": 1,
+          "lower_average_precision": 0.14176084373048584,
+          "lower_target_vs_trap_auroc": 0.734375,
+          "lower_mean_target_giu": 0.0015121749982237817,
+          "lower_mean_trap_giu": 0.0008484479386359454,
+          "lower_target_trap_mean_ratio": 1.7822837788410821,
+          "lower_top8_true_positive": 1,
+          "symmetric_mean_average_precision": 0.13895338571515994,
+          "symmetric_mean_target_vs_trap_auroc": 0.84375,
+          "symmetric_mean_mean_target_giu": 0.0018490100607275965,
+          "symmetric_mean_mean_trap_giu": 0.0009081021690741181,
+          "symmetric_mean_target_trap_mean_ratio": 2.0361255855283025,
+          "symmetric_mean_top8_true_positive": 1,
+          "upper_target_ranks": {
+            "3-55": 317,
+            "8-37": 39,
+            "9-47": 1107,
+            "17-18": 1412,
+            "22-32": 938,
+            "34-58": 1,
+            "35-42": 63,
+            "39-44": 753
+          }
+        },
+        {
+          "order": "fixed_reordered_layout",
+          "seed": 4,
+          "test_accuracy": 0.8136,
+          "upper_average_precision": 0.08938875626866054,
+          "upper_target_vs_trap_auroc": 0.890625,
+          "upper_mean_target_giu": 0.00023226696364581583,
+          "upper_mean_trap_giu": 9.977079331874848e-05,
+          "upper_target_trap_mean_ratio": 2.328005580765902,
+          "upper_top8_true_positive": 1,
+          "lower_average_precision": 0.13707497387624845,
+          "lower_target_vs_trap_auroc": 0.859375,
+          "lower_mean_target_giu": 0.0002044868947006762,
+          "lower_mean_trap_giu": 0.00011353738480247558,
+          "lower_target_trap_mean_ratio": 1.801053415618364,
+          "lower_top8_true_positive": 1,
+          "symmetric_mean_average_precision": 0.0826347469049194,
+          "symmetric_mean_target_vs_trap_auroc": 0.890625,
+          "symmetric_mean_mean_target_giu": 0.00021837692917324602,
+          "symmetric_mean_mean_trap_giu": 0.00010665408906061202,
+          "symmetric_mean_target_trap_mean_ratio": 2.0475251450236835,
+          "symmetric_mean_top8_true_positive": 1,
+          "upper_target_ranks": {
+            "3-55": 58,
+            "8-37": 192,
+            "9-47": 194,
+            "17-18": 2,
+            "22-32": 285,
+            "34-58": 113,
+            "35-42": 79,
+            "39-44": 311
+          }
+        },
+        {
+          "order": "fixed_reordered_layout",
+          "seed": 5,
+          "test_accuracy": 0.8232,
+          "upper_average_precision": 0.07945345439262785,
+          "upper_target_vs_trap_auroc": 0.828125,
+          "upper_mean_target_giu": 0.000690745635703206,
+          "upper_mean_trap_giu": 0.00027024010885506866,
+          "upper_target_trap_mean_ratio": 2.556044099549637,
+          "upper_top8_true_positive": 2,
+          "lower_average_precision": 0.09873406412997313,
+          "lower_target_vs_trap_auroc": 0.65625,
+          "lower_mean_target_giu": 0.0006537049362435937,
+          "lower_mean_trap_giu": 0.0002744621666148305,
+          "lower_target_trap_mean_ratio": 2.381767018397825,
+          "lower_top8_true_positive": 2,
+          "symmetric_mean_average_precision": 0.09830121748697665,
+          "symmetric_mean_target_vs_trap_auroc": 0.75,
+          "symmetric_mean_mean_target_giu": 0.0006722252859733999,
+          "symmetric_mean_mean_trap_giu": 0.0002723511377349496,
+          "symmetric_mean_target_trap_mean_ratio": 2.4682301368799022,
+          "symmetric_mean_top8_true_positive": 2,
+          "upper_target_ranks": {
+            "3-55": 1281,
+            "8-37": 515,
+            "9-47": 218,
+            "17-18": 3,
+            "22-32": 8,
+            "34-58": 329,
+            "35-42": 1538,
+            "39-44": 1000
+          }
+        },
+        {
+          "order": "fixed_reordered_layout",
+          "seed": 6,
+          "test_accuracy": 0.811,
+          "upper_average_precision": 0.08942289847248382,
+          "upper_target_vs_trap_auroc": 0.640625,
+          "upper_mean_target_giu": 0.0006822568455711007,
+          "upper_mean_trap_giu": 0.0004950768571346998,
+          "upper_target_trap_mean_ratio": 1.3780826870363991,
+          "upper_top8_true_positive": 2,
+          "lower_average_precision": 0.06843744970692488,
+          "lower_target_vs_trap_auroc": 0.78125,
+          "lower_mean_target_giu": 0.0006804590925574303,
+          "lower_mean_trap_giu": 0.00045291917771100995,
+          "lower_target_trap_mean_ratio": 1.5023852511498248,
+          "lower_top8_true_positive": 1,
+          "symmetric_mean_average_precision": 0.132462907555934,
+          "symmetric_mean_target_vs_trap_auroc": 0.75,
+          "symmetric_mean_mean_target_giu": 0.0006813579690642655,
+          "symmetric_mean_mean_trap_giu": 0.00047399801742285493,
+          "symmetric_mean_target_trap_mean_ratio": 1.4374700821902104,
+          "symmetric_mean_top8_true_positive": 2,
+          "upper_target_ranks": {
+            "3-55": 5,
+            "8-37": 449,
+            "9-47": 830,
+            "17-18": 1745,
+            "22-32": 8,
+            "34-58": 1067,
+            "35-42": 682,
+            "39-44": 13
+          }
+        },
+        {
+          "order": "fixed_reordered_layout",
+          "seed": 7,
+          "test_accuracy": 0.8226,
+          "upper_average_precision": 0.046182365032496495,
+          "upper_target_vs_trap_auroc": 0.546875,
+          "upper_mean_target_giu": 0.00016182149802334607,
+          "upper_mean_trap_giu": 8.927769230213017e-05,
+          "upper_target_trap_mean_ratio": 1.8125636298248318,
+          "upper_top8_true_positive": 1,
+          "lower_average_precision": 0.03513717752164495,
+          "lower_target_vs_trap_auroc": 0.46875,
+          "lower_mean_target_giu": 0.00014167639673687515,
+          "lower_mean_trap_giu": 0.0001034997688839212,
+          "lower_target_trap_mean_ratio": 1.3688571314048206,
+          "lower_top8_true_positive": 1,
+          "symmetric_mean_average_precision": 0.04570473168269621,
+          "symmetric_mean_target_vs_trap_auroc": 0.515625,
+          "symmetric_mean_mean_target_giu": 0.0001517489473801106,
+          "symmetric_mean_mean_trap_giu": 9.638873059302568e-05,
+          "symmetric_mean_target_trap_mean_ratio": 1.5743432499308818,
+          "symmetric_mean_top8_true_positive": 1,
+          "upper_target_ranks": {
+            "3-55": 1456,
+            "8-37": 1338,
+            "9-47": 1154,
+            "17-18": 3,
+            "22-32": 1363,
+            "34-58": 1262,
+            "35-42": 186,
+            "39-44": 1060
+          }
+        },
+        {
+          "order": "fixed_reordered_layout",
+          "seed": 8,
+          "test_accuracy": 0.8168,
+          "upper_average_precision": 0.1315994107951143,
+          "upper_target_vs_trap_auroc": 0.5,
+          "upper_mean_target_giu": 0.0008645932473242282,
+          "upper_mean_trap_giu": 0.000445503393188119,
+          "upper_target_trap_mean_ratio": 1.9407108016284018,
+          "upper_top8_true_positive": 1,
+          "lower_average_precision": 0.12970145222864102,
+          "lower_target_vs_trap_auroc": 0.578125,
+          "lower_mean_target_giu": 0.000708933993987739,
+          "lower_mean_trap_giu": 0.0004172478813678026,
+          "lower_target_trap_mean_ratio": 1.6990715247302046,
+          "lower_top8_true_positive": 1,
+          "symmetric_mean_average_precision": 0.1307187457092638,
+          "symmetric_mean_target_vs_trap_auroc": 0.59375,
+          "symmetric_mean_mean_target_giu": 0.0007867636206559836,
+          "symmetric_mean_mean_trap_giu": 0.00043137563727796077,
+          "symmetric_mean_target_trap_mean_ratio": 1.8238480634157872,
+          "symmetric_mean_top8_true_positive": 1,
+          "upper_target_ranks": {
+            "3-55": 1500,
+            "8-37": 1517,
+            "9-47": 79,
+            "17-18": 1,
+            "22-32": 864,
+            "34-58": 453,
+            "35-42": 1675,
+            "39-44": 1681
+          }
+        },
+        {
+          "order": "fixed_reordered_layout",
+          "seed": 9,
+          "test_accuracy": 0.82,
+          "upper_average_precision": 0.27402866019642014,
+          "upper_target_vs_trap_auroc": 0.8125,
+          "upper_mean_target_giu": 0.0031336455121636388,
+          "upper_mean_trap_giu": 0.0015319497793912888,
+          "upper_target_trap_mean_ratio": 2.0455275716719177,
+          "upper_top8_true_positive": 2,
+          "lower_average_precision": 0.24756350194292653,
+          "lower_target_vs_trap_auroc": 0.875,
+          "lower_mean_target_giu": 0.0030403079614043237,
+          "lower_mean_trap_giu": 0.0013172414287924766,
+          "lower_target_trap_mean_ratio": 2.308087109125534,
+          "lower_top8_true_positive": 2,
+          "symmetric_mean_average_precision": 0.2808146830215808,
+          "symmetric_mean_target_vs_trap_auroc": 0.859375,
+          "symmetric_mean_mean_target_giu": 0.0030869767367839814,
+          "symmetric_mean_mean_trap_giu": 0.0014245956040918827,
+          "symmetric_mean_target_trap_mean_ratio": 2.1669144056847114,
+          "symmetric_mean_top8_true_positive": 2,
+          "upper_target_ranks": {
+            "3-55": 193,
+            "8-37": 61,
+            "9-47": 2,
+            "17-18": 1,
+            "22-32": 665,
+            "34-58": 514,
+            "35-42": 155,
+            "39-44": 74
+          }
+        }
+      ],
+      "seed_summary": {
+        "upper": {
+          "average_precision": {
+            "mean": 0.12636613058478685,
+            "sd": 0.0795603810790334,
+            "ci95_half_width": 0.049312035081259226,
+            "min": 0.012869237913279227,
+            "max": 0.27402866019642014
+          },
+          "target_vs_trap_auroc": {
+            "mean": 0.6875,
+            "sd": 0.13339842161318435,
+            "ci95_half_width": 0.08268119831954272,
+            "min": 0.5,
+            "max": 0.890625
+          },
+          "mean_target_giu": {
+            "mean": 0.001317562709902413,
+            "sd": 0.0011525178354385877,
+            "ci95_half_width": 0.0007143379551748002,
+            "min": 0.00016182149802334607,
+            "max": 0.0031336455121636388
+          },
+          "mean_trap_giu": {
+            "mean": 0.0006845263049262576,
+            "sd": 0.0005753486582245799,
+            "ci95_half_width": 0.00035660479290744245,
+            "min": 8.927769230213017e-05,
+            "max": 0.0015319497793912888
+          },
+          "target_trap_mean_ratio": {
+            "mean": 1.924356247527058,
+            "sd": 0.41550188951147005,
+            "ci95_half_width": 0.25753073922013486,
+            "min": 1.3408790049353958,
+            "max": 2.556044099549637
+          },
+          "top8_true_positive": {
+            "mean": 1.4,
+            "sd": 0.6992058987801011,
+            "ci95_half_width": 0.4333723059397722,
+            "min": 0.0,
+            "max": 2.0
+          }
+        },
+        "lower": {
+          "average_precision": {
+            "mean": 0.12614165758566626,
+            "sd": 0.0728630811851209,
+            "ci95_half_width": 0.04516100560101758,
+            "min": 0.01861704956581228,
+            "max": 0.24756350194292653
+          },
+          "target_vs_trap_auroc": {
+            "mean": 0.6984375,
+            "sd": 0.12652069782911674,
+            "ci95_half_width": 0.07841834095361024,
+            "min": 0.46875,
+            "max": 0.875
+          },
+          "mean_target_giu": {
+            "mean": 0.0012491436886554585,
+            "sd": 0.0011641008669919404,
+            "ci95_half_width": 0.0007215171925107659,
+            "min": 0.00014167639673687515,
+            "max": 0.00317953022941947
+          },
+          "mean_trap_giu": {
+            "mean": 0.000631763540788088,
+            "sd": 0.0005168280331278914,
+            "ci95_half_width": 0.0003203333336885824,
+            "min": 0.0001034997688839212,
+            "max": 0.0013862440906465053
+          },
+          "target_trap_mean_ratio": {
+            "mean": 1.819357452992215,
+            "sd": 0.46083027061766635,
+            "ci95_half_width": 0.2856255609011046,
+            "min": 1.2049745304495423,
+            "max": 2.5877380652053446
+          },
+          "top8_true_positive": {
+            "mean": 1.3,
+            "sd": 0.674948557710553,
+            "ci95_half_width": 0.41833745017894614,
+            "min": 0.0,
+            "max": 2.0
+          }
+        },
+        "symmetric_mean": {
+          "average_precision": {
+            "mean": 0.13420559673407612,
+            "sd": 0.08083719216538483,
+            "ci95_half_width": 0.05010341079148562,
+            "min": 0.015344338088706326,
+            "max": 0.2808146830215808
+          },
+          "target_vs_trap_auroc": {
+            "mean": 0.728125,
+            "sd": 0.11881394477174059,
+            "ci95_half_width": 0.07364164592055834,
+            "min": 0.515625,
+            "max": 0.890625
+          },
+          "mean_target_giu": {
+            "mean": 0.001283353199278936,
+            "sd": 0.001152189351292487,
+            "ci95_half_width": 0.000714134358591721,
+            "min": 0.0001517489473801106,
+            "max": 0.0030869767367839814
+          },
+          "mean_trap_giu": {
+            "mean": 0.0006581449228571729,
+            "sd": 0.0005448287535578059,
+            "ci95_half_width": 0.00033768836001467367,
+            "min": 9.638873059302568e-05,
+            "max": 0.0014245956040918827
+          },
+          "target_trap_mean_ratio": {
+            "mean": 1.8675254008446636,
+            "sd": 0.4023161832812597,
+            "ci95_half_width": 0.2493581538280488,
+            "min": 1.2750009320892135,
+            "max": 2.4682301368799022
+          },
+          "top8_true_positive": {
+            "mean": 1.4,
+            "sd": 0.6992058987801011,
+            "ci95_half_width": 0.4333723059397722,
+            "min": 0.0,
+            "max": 2.0
+          }
+        }
+      },
+      "aggregate_mean_matrix": {
+        "upper": {
+          "average_precision": 0.3972290955263091,
+          "target_vs_trap_auroc": 1.0,
+          "mean_target_giu": 0.0013175627099024133,
+          "mean_trap_giu": 0.0006845263049262576,
+          "target_trap_mean_ratio": 1.92478024645441,
+          "top8_true_positive": 3,
+          "top8_pairs": [
+            [
+              17,
+              18
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              19,
+              21
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              34,
+              58
+            ],
+            [
+              35,
+              58
+            ],
+            [
+              39,
+              44
+            ]
+          ],
+          "target_ranks": {
+            "3-55": 133,
+            "8-37": 74,
+            "9-47": 45,
+            "17-18": 2,
+            "22-32": 119,
+            "34-58": 1,
+            "35-42": 15,
+            "39-44": 5
+          }
+        },
+        "lower": {
+          "average_precision": 0.35281813120064787,
+          "target_vs_trap_auroc": 0.9375,
+          "mean_target_giu": 0.0012491436886554585,
+          "mean_trap_giu": 0.000631763540788088,
+          "target_trap_mean_ratio": 1.977232948731495,
+          "top8_true_positive": 3,
+          "top8_pairs": [
+            [
+              17,
+              18
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              34,
+              58
+            ],
+            [
+              35,
+              58
+            ],
+            [
+              36,
+              58
+            ],
+            [
+              39,
+              44
+            ]
+          ],
+          "target_ranks": {
+            "3-55": 420,
+            "8-37": 898,
+            "9-47": 15,
+            "17-18": 1,
+            "22-32": 44,
+            "34-58": 3,
+            "35-42": 22,
+            "39-44": 6
+          }
+        },
+        "symmetric_mean": {
+          "average_precision": 0.41774578131496387,
+          "target_vs_trap_auroc": 1.0,
+          "mean_target_giu": 0.001283353199278936,
+          "mean_trap_giu": 0.0006581449228571728,
+          "target_trap_mean_ratio": 1.9499553285401439,
+          "top8_true_positive": 3,
+          "top8_pairs": [
+            [
+              17,
+              18
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              19,
+              21
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              34,
+              58
+            ],
+            [
+              35,
+              58
+            ],
+            [
+              39,
+              44
+            ]
+          ],
+          "target_ranks": {
+            "3-55": 222,
+            "8-37": 268,
+            "9-47": 24,
+            "17-18": 1,
+            "22-32": 69,
+            "34-58": 2,
+            "35-42": 17,
+            "39-44": 4
+          }
+        }
+      },
+      "stability_upper_convention": {
+        "pairwise_all_pair_spearman": {
+          "mean": 0.07600078693201764,
+          "sd": 0.06307343133642365,
+          "ci95_half_width": 0.0184287667255414,
+          "min": -0.060160235734660256,
+          "max": 0.1986978822522429
+        },
+        "pairwise_top8_jaccard": {
+          "mean": 0.05966477966477968,
+          "sd": 0.11584343416192376,
+          "ci95_half_width": 0.0338470823549895,
+          "min": 0.0,
+          "max": 0.45454545454545453
+        },
+        "pairwise_comparisons": 45
+      }
+    }
+  ]
+}

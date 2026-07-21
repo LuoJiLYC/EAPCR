@@ -1,0 +1,7 @@
+{
+  "python": "Python 3.12.3",
+  "torch": "2.13.0+cu130",
+  "cuda_available": true,
+  "cuda": "13.0",
+  "gpu": "NVIDIA A100-SXM4-40GB"
+}

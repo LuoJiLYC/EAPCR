@@ -1,0 +1,13 @@
+{
+  "expected_script_jobs": 132,
+  "completed_script_jobs": 132,
+  "succeeded_script_jobs": 132,
+  "failed_script_jobs": 0,
+  "failed_jobs": [],
+  "finished_at": "2026-07-20T22:28:17+0800",
+  "tabpfn_tail_device": "two RTX 4090 workers; per-job CPU fallback on GPU failure",
+  "fresh_script_jobs": 131,
+  "summary_replay_jobs": [
+    "13_Airlines/05_tabpfn"
+  ]
+}

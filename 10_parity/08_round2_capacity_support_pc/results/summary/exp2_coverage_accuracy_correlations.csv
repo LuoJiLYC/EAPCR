@@ -1,0 +1,10 @@
+model_variant,coverage_metric,pearson_corr_mean_acc
+full_designed_pc,orig_cov,-0.09341743959510175
+full_designed_pc,pc_cov,0.5522091367276885
+full_designed_pc,union_cov,0.5344144129391205
+matched_mlp,orig_cov,-0.08314896519316169
+matched_mlp,pc_cov,0.3519195762762354
+matched_mlp,union_cov,0.16939835210237414
+standard_mlp,orig_cov,-0.276939604936646
+standard_mlp,pc_cov,-0.06856516579810787
+standard_mlp,union_cov,-0.4200731940846819

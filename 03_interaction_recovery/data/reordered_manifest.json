@@ -1,0 +1,26 @@
+{
+  "materialization": "on_the_fly",
+  "source": "dataset_seed{seed}_{split}.csv",
+  "feature_order_seed": 20260714,
+  "feature_order": [
+    32, 20, 33, 7, 11, 38, 15, 37, 1, 54,
+    9, 45, 31, 23, 21, 49, 19, 53, 6, 51,
+    34, 47, 4, 43, 50, 14, 18, 16, 44, 24,
+    36, 28, 55, 41, 56, 59, 40, 58, 42, 57,
+    17, 35, 0, 46, 2, 12, 27, 5, 39, 26,
+    48, 8, 10, 22, 29, 52, 30, 25, 3, 13
+  ],
+  "feature_order_semantics": "new_position -> source feature index",
+  "generation_config": {
+    "N": 60,
+    "K_int": 8,
+    "K_add": 0,
+    "K_spur": 8,
+    "rho": 0.05,
+    "beta_int": 1.2,
+    "beta_add": 0.0,
+    "n_train": 20000,
+    "n_test": 5000
+  },
+  "note": "The runner reads the canonical CSV once and applies this permutation in memory; a redundant materialized copy is archived under tmp/."
+}

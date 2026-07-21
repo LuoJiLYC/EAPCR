@@ -1,0 +1,8 @@
+split,n_images,n_classes,class_counts,image_sizes,image_modes,pixel_values,unique_content_hashes
+test,500,10,"{""airplane"": 50, ""automobile"": 50, ""bird"": 50, ""cat"": 50, ""deer"": 50, ""dog"": 50, ""frog"": 50, ""horse"": 50, ""ship"": 50, ""truck"": 50}","[[32, 32]]","[""L""]","[0, 85, 170, 255]",500
+train_500,500,10,"{""airplane"": 50, ""automobile"": 50, ""bird"": 50, ""cat"": 50, ""deer"": 50, ""dog"": 50, ""frog"": 50, ""horse"": 50, ""ship"": 50, ""truck"": 50}","[[32, 32]]","[""L""]","[0, 85, 170, 255]",500
+train_1000,1000,10,"{""airplane"": 100, ""automobile"": 100, ""bird"": 100, ""cat"": 100, ""deer"": 100, ""dog"": 100, ""frog"": 100, ""horse"": 100, ""ship"": 100, ""truck"": 100}","[[32, 32]]","[""L""]","[0, 85, 170, 255]",1000
+train_2000,2000,10,"{""airplane"": 200, ""automobile"": 200, ""bird"": 200, ""cat"": 200, ""deer"": 200, ""dog"": 200, ""frog"": 200, ""horse"": 200, ""ship"": 200, ""truck"": 200}","[[32, 32]]","[""L""]","[0, 85, 170, 255]",1999
+train_4000,4000,10,"{""airplane"": 400, ""automobile"": 400, ""bird"": 400, ""cat"": 400, ""deer"": 400, ""dog"": 400, ""frog"": 400, ""horse"": 400, ""ship"": 400, ""truck"": 400}","[[32, 32]]","[""L""]","[0, 85, 170, 255]",3999
+train_7000,7000,10,"{""airplane"": 700, ""automobile"": 700, ""bird"": 700, ""cat"": 700, ""deer"": 700, ""dog"": 700, ""frog"": 700, ""horse"": 700, ""ship"": 700, ""truck"": 700}","[[32, 32]]","[""L""]","[0, 85, 170, 255]",6999
+train_10000,10000,10,"{""airplane"": 1000, ""automobile"": 1000, ""bird"": 1000, ""cat"": 1000, ""deer"": 1000, ""dog"": 1000, ""frog"": 1000, ""horse"": 1000, ""ship"": 1000, ""truck"": 1000}","[[32, 32]]","[""L""]","[0, 85, 170, 255]",9999

@@ -129,6 +129,143 @@ def get_or_create_groups(feature_num, train_size, groups_dir, min_group_size, ma
     return groups, group_path
 
 
+def permute_reference_groups(reference_groups, feature_num, seed):
+    """Randomize feature identities while preserving the full group topology."""
+    if not reference_groups:
+        raise ValueError("reference_groups must not be empty")
+
+    flattened = [feature_index for group in reference_groups for feature_index in group]
+    if min(flattened) < 0 or max(flattened) >= feature_num:
+        raise ValueError("Reference groups contain an out-of-range feature index")
+
+    rng = np.random.default_rng(seed)
+    permutation = rng.permutation(feature_num)
+    matched_groups = [sorted(int(permutation[index]) for index in group) for group in reference_groups]
+
+    if [len(group) for group in matched_groups] != [len(group) for group in reference_groups]:
+        raise AssertionError("Parameter-matched randomization changed group sizes")
+
+    return matched_groups
+
+
+def get_or_create_parameter_matched_groups(
+    reference_group_path,
+    output_group_path,
+    feature_num,
+    seed,
+):
+    """Create a fixed random relabeling with exactly matched group sizes/overlaps."""
+    reference_group_path = Path(reference_group_path)
+    output_group_path = Path(output_group_path)
+    reference_groups = load_groups(reference_group_path)
+
+    if output_group_path.exists():
+        matched_groups = load_groups(output_group_path)
+    else:
+        output_group_path.parent.mkdir(parents=True, exist_ok=True)
+        matched_groups = permute_reference_groups(reference_groups, feature_num, seed)
+        save_groups(matched_groups, output_group_path)
+        print(f"Saved {len(matched_groups)} parameter-matched random groups to: {output_group_path}")
+
+    reference_sizes = [len(group) for group in reference_groups]
+    matched_sizes = [len(group) for group in matched_groups]
+    if reference_sizes != matched_sizes:
+        raise AssertionError("Saved random groups no longer match the reference group-size sequence")
+
+    return matched_groups, reference_groups, output_group_path
+
+
+def generate_capacity_matched_groups(reference_group_sets, feature_num, seed):
+    """Create one random baseline at the mean capacity of all reference methods.
+
+    CG-MLP parameter count is determined by the number of groups and the sum of
+    group sizes (for a fixed classifier configuration).  We therefore match the
+    rounded mean of both quantities across the dependence-based methods.  Group
+    sizes are sampled from their pooled empirical distribution, then adjusted
+    to the target total. Feature identities are sampled independently per group,
+    so overlap is allowed but carries no dependence information.
+    """
+    if not reference_group_sets:
+        raise ValueError("reference_group_sets must not be empty")
+
+    group_counts = [len(groups) for groups in reference_group_sets]
+    membership_counts = [sum(len(group) for group in groups) for groups in reference_group_sets]
+    target_group_count = int(round(float(np.mean(group_counts))))
+    target_memberships = int(round(float(np.mean(membership_counts))))
+
+    pooled_sizes = np.asarray(
+        [len(group) for groups in reference_group_sets for group in groups],
+        dtype=np.int64,
+    )
+    rng = np.random.default_rng(seed)
+    group_sizes = rng.choice(pooled_sizes, size=target_group_count, replace=False).astype(np.int64)
+
+    difference = target_memberships - int(group_sizes.sum())
+    while difference != 0:
+        order = rng.permutation(target_group_count)
+        changed = False
+        for index in order:
+            if difference > 0 and group_sizes[index] < feature_num:
+                group_sizes[index] += 1
+                difference -= 1
+                changed = True
+            elif difference < 0 and group_sizes[index] > 1:
+                group_sizes[index] -= 1
+                difference += 1
+                changed = True
+            if difference == 0:
+                break
+        if not changed:
+            raise ValueError("Could not adjust sampled group sizes to the target capacity")
+
+    groups = [
+        sorted(int(value) for value in rng.choice(feature_num, size=int(size), replace=False))
+        for size in group_sizes
+    ]
+    if len(groups) != target_group_count:
+        raise AssertionError("Capacity-matched group count changed unexpectedly")
+    if sum(len(group) for group in groups) != target_memberships:
+        raise AssertionError("Capacity-matched total membership count changed unexpectedly")
+
+    metadata = {
+        "reference_group_counts": group_counts,
+        "reference_membership_counts": membership_counts,
+        "target_group_count": target_group_count,
+        "target_memberships": target_memberships,
+    }
+    return groups, metadata
+
+
+def get_or_create_capacity_matched_groups(
+    reference_group_paths,
+    output_group_path,
+    feature_num,
+    seed,
+):
+    reference_group_sets = [load_groups(path) for path in reference_group_paths]
+    generated_groups, metadata = generate_capacity_matched_groups(
+        reference_group_sets=reference_group_sets,
+        feature_num=feature_num,
+        seed=seed,
+    )
+
+    output_group_path = Path(output_group_path)
+    if output_group_path.exists():
+        groups = load_groups(output_group_path)
+    else:
+        output_group_path.parent.mkdir(parents=True, exist_ok=True)
+        groups = generated_groups
+        save_groups(groups, output_group_path)
+        print(f"Saved {len(groups)} capacity-matched random groups to: {output_group_path}")
+
+    if len(groups) != metadata["target_group_count"]:
+        raise AssertionError("Saved capacity-matched group count is invalid")
+    if sum(len(group) for group in groups) != metadata["target_memberships"]:
+        raise AssertionError("Saved capacity-matched membership count is invalid")
+
+    return groups, reference_group_sets, metadata, output_group_path
+
+
 def build_cgmlp(
     feature_groups,
     classifier_hidden_layers,
