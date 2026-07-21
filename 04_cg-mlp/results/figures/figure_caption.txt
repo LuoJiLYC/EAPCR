@@ -1,0 +1,3 @@
+Figure a. Learning curves across six training-set sizes. Points show mean test accuracy. Error bars for EAPCR, Random CG-MLP and MLP show the sample standard deviation across ten evaluated network configurations; VGG16 error bars show the sample standard deviation across ten random seeds. The CG-MLP-family line and shaded band show the mean and sample standard deviation across 60 results (six dependence criteria by ten configurations).
+
+Figure b. Mean test accuracy for every evaluated method and training-set size. The Random CG-MLP row reports the completed random control. Its average parameter count matches the six dependence-based variants. Each non-VGG16 cell summarizes ten network configurations; each VGG16 cell summarizes ten random seeds.

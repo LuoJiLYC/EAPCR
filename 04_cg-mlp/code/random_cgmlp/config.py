@@ -11,6 +11,23 @@ DATA_DIR = PROJECT_DIR / "data"
 TEST_DIR = DATA_DIR / "test"
 RESULTS_DIR = BASE_DIR / "results"
 GROUPS_DIR = BASE_DIR / "random_groups"
+PARAMETER_MATCHED_RESULTS_DIR = BASE_DIR / "results_parameter_matched"
+PARAMETER_MATCHED_GROUPS_DIR = BASE_DIR / "parameter_matched_groups"
+CAPACITY_MATCHED_RESULTS_DIR = BASE_DIR / "results_capacity_matched"
+CAPACITY_MATCHED_GROUPS_DIR = BASE_DIR / "capacity_matched_groups"
+
+REFERENCE_METHODS = [
+    "covariance",
+    "distance",
+    "kendall",
+    "mutual_info",
+    "pearson",
+    "spearman",
+]
+REFERENCE_GROUP_DIRS = {
+    method: BASE_DIR.parent / f"{method}_cgmlp" / "groups"
+    for method in REFERENCE_METHODS
+}
 
 TRAIN_SIZES = [500, 1000, 2000, 4000, 7000, 10000]
 IMAGE_SIZE = (32, 32)

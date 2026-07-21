@@ -21,9 +21,9 @@ import model_core as T  # noqa: E402
 
 DATA_FILE = ROOT / "data" / "master_price_2020_2025.npz"
 RAW_DIR = ROOT / "results" / "raw"
-MODEL_DIR = ROOT / "models"
+MODEL_DIR = ROOT / "results" / "models"
 RESULT_CSV = RAW_DIR / "experiment_runs.csv"
-SUMMARY_CSV = ROOT / "results.csv"
+SUMMARY_CSV = ROOT / "results" / "summary.csv"
 KMAX = 12
 T0 = 336
 RUN_COLUMNS = ["task", "config", "stage", "seed", "description", "features", "train_n", "dev_n", "test_n", "feature_nodes", "parameters", "best_epoch", "dev_rmse", "dev_mae", "test_rmse", "test_mae", "runtime_s", "status", "error"]
@@ -419,9 +419,17 @@ def run_baselines(data: PriceData) -> list[dict]:
 def append_row(row: dict) -> None:
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
-    pd.DataFrame([row]).reindex(columns=RUN_COLUMNS).to_csv(
-        RESULT_CSV, mode="a", header=not RESULT_CSV.exists(), index=False
-    )
+    frame = pd.DataFrame([row]).reindex(columns=RUN_COLUMNS)
+    if RESULT_CSV.exists():
+        existing = pd.read_csv(RESULT_CSV).reindex(columns=RUN_COLUMNS)
+        keep = ~(
+            existing["config"].astype(str).eq(str(row["config"]))
+            & existing["seed"].astype(int).eq(int(row["seed"]))
+        )
+        frame = pd.concat([existing.loc[keep], frame], ignore_index=True)
+    temp_csv = RESULT_CSV.with_name(f"{RESULT_CSV.name}.tmp")
+    frame.to_csv(temp_csv, index=False)
+    temp_csv.replace(RESULT_CSV)
 
 
 

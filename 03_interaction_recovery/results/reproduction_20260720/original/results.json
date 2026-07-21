@@ -1,0 +1,855 @@
+{
+  "config": {
+    "N": 60,
+    "K_int": 8,
+    "K_add": 0,
+    "K_spur": 8,
+    "rho": 0.05,
+    "beta_int": 1.2,
+    "beta_add": 0.0,
+    "n_train": 20000,
+    "n_test": 5000,
+    "emb_dim": 32,
+    "hidden": 256,
+    "batch_size": 256,
+    "learning_rate": 0.0005,
+    "variant": "full",
+    "top_k": 8,
+    "truth_definition": "eight injected positive XOR pairs",
+    "permutation_rule": "generator_matrix_auto_transpose",
+    "epochs": 20,
+    "cnn_channels": [
+      32,
+      64
+    ],
+    "cnn_pool": 8,
+    "weight_decay": 1e-05,
+    "data_dir": "/mnt/data/luyuchao/06_EAPCR/101_fuxian/GIU/03_interaction_recovery/data/original_csv",
+    "feature_order_seed": null,
+    "feature_order": null
+  },
+  "device": "cuda:0",
+  "elapsed_seconds": 415.6113703250885,
+  "per_seed": [
+    {
+      "total_unordered_pairs": 1770,
+      "true_positive": 1,
+      "false_positive": 7,
+      "false_negative": 7,
+      "true_negative": 1755,
+      "precision": 0.125,
+      "recall": 0.125,
+      "f1": 0.125,
+      "seed": 0,
+      "test_accuracy": 0.793,
+      "predicted_pairs": [
+        [
+          2,
+          57
+        ],
+        [
+          41,
+          43
+        ],
+        [
+          45,
+          46
+        ],
+        [
+          45,
+          48
+        ],
+        [
+          46,
+          48
+        ],
+        [
+          47,
+          50
+        ],
+        [
+          48,
+          49
+        ],
+        [
+          48,
+          50
+        ]
+      ],
+      "matched_pairs": [
+        [
+          2,
+          57
+        ]
+      ],
+      "missed_pairs": [
+        [
+          0,
+          59
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          6,
+          53
+        ],
+        [
+          7,
+          52
+        ]
+      ]
+    },
+    {
+      "total_unordered_pairs": 1770,
+      "true_positive": 1,
+      "false_positive": 7,
+      "false_negative": 7,
+      "true_negative": 1755,
+      "precision": 0.125,
+      "recall": 0.125,
+      "f1": 0.125,
+      "seed": 1,
+      "test_accuracy": 0.808,
+      "predicted_pairs": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          0,
+          50
+        ],
+        [
+          0,
+          59
+        ],
+        [
+          1,
+          59
+        ],
+        [
+          9,
+          32
+        ],
+        [
+          9,
+          59
+        ],
+        [
+          23,
+          59
+        ]
+      ],
+      "matched_pairs": [
+        [
+          0,
+          59
+        ]
+      ],
+      "missed_pairs": [
+        [
+          1,
+          58
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          6,
+          53
+        ],
+        [
+          7,
+          52
+        ]
+      ]
+    },
+    {
+      "total_unordered_pairs": 1770,
+      "true_positive": 1,
+      "false_positive": 7,
+      "false_negative": 7,
+      "true_negative": 1755,
+      "precision": 0.125,
+      "recall": 0.125,
+      "f1": 0.125,
+      "seed": 2,
+      "test_accuracy": 0.7898,
+      "predicted_pairs": [
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          12,
+          47
+        ],
+        [
+          22,
+          37
+        ],
+        [
+          27,
+          38
+        ],
+        [
+          32,
+          37
+        ],
+        [
+          32,
+          43
+        ],
+        [
+          38,
+          47
+        ]
+      ],
+      "matched_pairs": [
+        [
+          3,
+          56
+        ]
+      ],
+      "missed_pairs": [
+        [
+          0,
+          59
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          6,
+          53
+        ],
+        [
+          7,
+          52
+        ]
+      ]
+    },
+    {
+      "total_unordered_pairs": 1770,
+      "true_positive": 1,
+      "false_positive": 7,
+      "false_negative": 7,
+      "true_negative": 1755,
+      "precision": 0.125,
+      "recall": 0.125,
+      "f1": 0.125,
+      "seed": 3,
+      "test_accuracy": 0.81,
+      "predicted_pairs": [
+        [
+          1,
+          58
+        ],
+        [
+          16,
+          56
+        ],
+        [
+          20,
+          38
+        ],
+        [
+          20,
+          47
+        ],
+        [
+          29,
+          38
+        ],
+        [
+          34,
+          47
+        ],
+        [
+          34,
+          56
+        ],
+        [
+          43,
+          56
+        ]
+      ],
+      "matched_pairs": [
+        [
+          1,
+          58
+        ]
+      ],
+      "missed_pairs": [
+        [
+          0,
+          59
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          6,
+          53
+        ],
+        [
+          7,
+          52
+        ]
+      ]
+    },
+    {
+      "total_unordered_pairs": 1770,
+      "true_positive": 1,
+      "false_positive": 7,
+      "false_negative": 7,
+      "true_negative": 1755,
+      "precision": 0.125,
+      "recall": 0.125,
+      "f1": 0.125,
+      "seed": 4,
+      "test_accuracy": 0.8154,
+      "predicted_pairs": [
+        [
+          5,
+          54
+        ],
+        [
+          25,
+          57
+        ],
+        [
+          37,
+          50
+        ],
+        [
+          38,
+          50
+        ],
+        [
+          38,
+          52
+        ],
+        [
+          39,
+          49
+        ],
+        [
+          40,
+          49
+        ],
+        [
+          41,
+          50
+        ]
+      ],
+      "matched_pairs": [
+        [
+          5,
+          54
+        ]
+      ],
+      "missed_pairs": [
+        [
+          0,
+          59
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          6,
+          53
+        ],
+        [
+          7,
+          52
+        ]
+      ]
+    },
+    {
+      "total_unordered_pairs": 1770,
+      "true_positive": 5,
+      "false_positive": 3,
+      "false_negative": 3,
+      "true_negative": 1759,
+      "precision": 0.625,
+      "recall": 0.625,
+      "f1": 0.625,
+      "seed": 5,
+      "test_accuracy": 0.8164,
+      "predicted_pairs": [
+        [
+          1,
+          58
+        ],
+        [
+          2,
+          56
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          2,
+          58
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          4,
+          56
+        ],
+        [
+          5,
+          54
+        ]
+      ],
+      "matched_pairs": [
+        [
+          1,
+          58
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          5,
+          54
+        ]
+      ],
+      "missed_pairs": [
+        [
+          0,
+          59
+        ],
+        [
+          6,
+          53
+        ],
+        [
+          7,
+          52
+        ]
+      ]
+    },
+    {
+      "total_unordered_pairs": 1770,
+      "true_positive": 3,
+      "false_positive": 5,
+      "false_negative": 5,
+      "true_negative": 1757,
+      "precision": 0.375,
+      "recall": 0.375,
+      "f1": 0.375,
+      "seed": 6,
+      "test_accuracy": 0.8126,
+      "predicted_pairs": [
+        [
+          1,
+          52
+        ],
+        [
+          1,
+          54
+        ],
+        [
+          1,
+          55
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          54
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          4,
+          56
+        ]
+      ],
+      "matched_pairs": [
+        [
+          1,
+          58
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          55
+        ]
+      ],
+      "missed_pairs": [
+        [
+          0,
+          59
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          6,
+          53
+        ],
+        [
+          7,
+          52
+        ]
+      ]
+    },
+    {
+      "total_unordered_pairs": 1770,
+      "true_positive": 2,
+      "false_positive": 6,
+      "false_negative": 6,
+      "true_negative": 1756,
+      "precision": 0.25,
+      "recall": 0.25,
+      "f1": 0.25,
+      "seed": 7,
+      "test_accuracy": 0.8198,
+      "predicted_pairs": [
+        [
+          2,
+          57
+        ],
+        [
+          7,
+          52
+        ],
+        [
+          20,
+          39
+        ],
+        [
+          20,
+          40
+        ],
+        [
+          21,
+          41
+        ],
+        [
+          23,
+          54
+        ],
+        [
+          50,
+          53
+        ],
+        [
+          50,
+          54
+        ]
+      ],
+      "matched_pairs": [
+        [
+          2,
+          57
+        ],
+        [
+          7,
+          52
+        ]
+      ],
+      "missed_pairs": [
+        [
+          0,
+          59
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          6,
+          53
+        ]
+      ]
+    },
+    {
+      "total_unordered_pairs": 1770,
+      "true_positive": 4,
+      "false_positive": 4,
+      "false_negative": 4,
+      "true_negative": 1758,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "seed": 8,
+      "test_accuracy": 0.8224,
+      "predicted_pairs": [
+        [
+          0,
+          59
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          4,
+          54
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          6,
+          53
+        ],
+        [
+          23,
+          33
+        ],
+        [
+          36,
+          56
+        ],
+        [
+          50,
+          54
+        ]
+      ],
+      "matched_pairs": [
+        [
+          0,
+          59
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          6,
+          53
+        ]
+      ],
+      "missed_pairs": [
+        [
+          2,
+          57
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          7,
+          52
+        ]
+      ]
+    },
+    {
+      "total_unordered_pairs": 1770,
+      "true_positive": 2,
+      "false_positive": 6,
+      "false_negative": 6,
+      "true_negative": 1756,
+      "precision": 0.25,
+      "recall": 0.25,
+      "f1": 0.25,
+      "seed": 9,
+      "test_accuracy": 0.8234,
+      "predicted_pairs": [
+        [
+          2,
+          54
+        ],
+        [
+          2,
+          58
+        ],
+        [
+          3,
+          56
+        ],
+        [
+          3,
+          57
+        ],
+        [
+          4,
+          55
+        ],
+        [
+          5,
+          57
+        ],
+        [
+          5,
+          58
+        ],
+        [
+          6,
+          56
+        ]
+      ],
+      "matched_pairs": [
+        [
+          3,
+          56
+        ],
+        [
+          4,
+          55
+        ]
+      ],
+      "missed_pairs": [
+        [
+          0,
+          59
+        ],
+        [
+          1,
+          58
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          6,
+          53
+        ],
+        [
+          7,
+          52
+        ]
+      ]
+    }
+  ]
+}

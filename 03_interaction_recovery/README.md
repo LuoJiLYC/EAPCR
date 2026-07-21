@@ -1,23 +1,39 @@
-# EAPCR Interaction-Recovery Package
+# Synthetic interaction-recovery experiment
 
-This package contains the final two-version Lemma1 synthetic interaction-recovery experiment.
+This self-contained experiment tests whether EAPCR recovers eight known positive-gain interaction pairs in a 60-feature binary classification problem, under the generation order and a fixed alternative feature order.
 
-## Directory structure
+## Contents
 
-- `data/original_csv/`: original feature-order CSV datasets, 10 seeds, train/test split.
-- `data/reordered_csv/`: alternative feature-order CSV datasets generated from the same samples by applying `feature_order` from `reordered_results.json`.
-- `data/reordered_csv/feature_order_mapping.csv`: mapping from reordered feature positions to source feature indices.
-- `code/EAPCR/`: EAPCR experiment, model, attribution, merge, and metric scripts.
-- `code/plot_true_and_trap_pairs.py`: script used to plot true interaction pairs and marginal-MI trap pairs.
-- `code/plot_minimal_giu_and_confusion.py`: script used to plot binarized GIU matrices and confusion matrices.
-- `outputs/`: final PNG figures used in the report.
-- `source/`: source result JSON/CSV files used to compute reported metrics and figures.
+- `data/`: deterministic source data and the fixed reordered-layout manifest.
+- `code/`: generation, training, attribution, analysis, audit, and unified reproduction scripts.
+- `results/manuscript_reference/`: archived manuscript-reference results.
+- `results/reproduction_20260720/`: independent ten-seed reproduction.
+- `results/analysis/`: artifact audit, interaction metrics, and verification summaries.
 
-## Final reported metrics
+## Environment
 
-| Feature order | Bayes accuracy bound | Test accuracy | PR-AUC (AP) | Best threshold | Predicted pairs | TP | FP | FN | Precision | Recall | F1 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Original order | 0.82506 | 0.80916 | 0.76055 | 0.008938 | 7 | 6 | 1 | 2 | 0.857 | 0.750 | 0.800 |
-| Alternative order | 0.82506 | 0.81184 | 0.40772 | 0.001311 | 5 | 3 | 2 | 5 | 0.600 | 0.375 | 0.462 |
+```bash
+conda env create -f code/environment.yml
+conda activate eapcr310-repro
+```
 
-The random PR-AUC baseline is the positive-pair prevalence, `8 / 1770 = 0.00452`.
+## Verify or analyze archived results
+
+Run from `03_interaction_recovery/`:
+
+```bash
+python code/reproduce.py verify
+python code/reproduce.py analyze
+```
+
+Both commands audit the packaged data and recompute aggregate interaction metrics. `verify` checks the default `results/reproduction_20260720` run against the saved reference tolerances.
+
+## Rerun training
+
+Two GPUs in parallel:
+
+```bash
+python code/reproduce.py train --device-original cuda:0 --device-reordered cuda:1 --output results/reproduction_new --analysis-output results/analysis_new
+```
+
+Add `--serial` to run the two layouts sequentially. The command refuses to overwrite a non-empty output directory. The final protocol uses 10 seeds, 20 epochs, 20,000 training samples, and 5,000 test samples per seed.

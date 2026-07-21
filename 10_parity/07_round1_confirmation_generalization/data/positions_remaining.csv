@@ -1,0 +1,11 @@
+k,position_type,position_set_id,positions
+8,paired_adj,100,"[1, 2, 3, 4, 5, 6, 7, 8]"
+8,paired_dispersed,100,"[5, 10, 15, 1, 6, 11, 16, 2]"
+8,paired_adj,101,"[2, 3, 4, 5, 6, 7, 8, 9]"
+8,paired_dispersed,101,"[10, 15, 1, 6, 11, 16, 2, 7]"
+8,paired_adj,102,"[4, 5, 6, 7, 8, 9, 10, 11]"
+8,paired_dispersed,102,"[1, 6, 11, 16, 2, 7, 12, 17]"
+8,paired_adj,103,"[5, 6, 7, 8, 9, 10, 11, 12]"
+8,paired_dispersed,103,"[6, 11, 16, 2, 7, 12, 17, 3]"
+8,paired_adj,104,"[7, 8, 9, 10, 11, 12, 13, 14]"
+8,paired_dispersed,104,"[16, 2, 7, 12, 17, 3, 8, 13]"

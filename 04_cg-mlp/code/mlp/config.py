@@ -49,5 +49,5 @@ mlp_config = {
 
     "mlp_10": {"hidden_layers": [64, 128, 128, 64], "activation": "ReLU", "dropout": 0.5,
                "learning_rate": 0.0003, "batch_size": 128, "epochs": 300},
-# }
+}
 

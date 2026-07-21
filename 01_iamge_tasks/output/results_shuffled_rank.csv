@@ -1,0 +1,10 @@
+model,TF_Flowers_4level,TF_Flowers_8level,cifar10_4level,cifar10_8level,imagenet10_4level,imagenet10_8level,stl10_4level,stl10_8level
+VGG16,7,6,8,7,6,7,5,4
+ResNet50,9,8,9,9,8,8,9,8
+RF,4,4,6,6,7,6,7,7
+LightGBM,1,1,1,1,3,1,2,2
+XGBoost,3,3,3,2,1,4,4,3
+CatBoost,6,5,5,5,5,5,6,6
+MLP,8,9,7,8,9,9,8,9
+TabPFN,2,2,4,4,4,2,3,5
+EAPCR,5,7,2,3,2,3,1,1

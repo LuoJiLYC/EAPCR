@@ -6,6 +6,7 @@ import os
 import random
 import argparse
 import json
+import tempfile
 from datetime import datetime
 from pathlib import Path
 
@@ -24,6 +25,9 @@ from models.GDN import GDN
 from train import train
 from test import test
 from evaluate import (get_err_scores, get_best_performance_data,get_val_performance_data, get_full_err_scores)
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 
 
@@ -71,6 +75,7 @@ class Main():
 
         self.output_dir = env_config.get('output_dir', 'output')
         os.makedirs(self.output_dir, exist_ok=True)
+        self.runtime_dir = tempfile.TemporaryDirectory(prefix='gdn_runtime_')
 
         dataset = self.env_config['dataset']
 
@@ -251,12 +256,12 @@ class Main():
         metrics_df = pd.DataFrame([{
             'Model':      'GDN',
             'Target_Class': 1,
-            'Precision':  round(pre_c1, 4),
-            'Recall':     round(rec_c1, 4),
-            'F1':         round(f1_c1,  4),
+            'Precision':  round(pre_c1, 6),
+            'Recall':     round(rec_c1, 6),
+            'F1':         round(f1_c1,  6),
         }])
         metric_path = os.path.join(self.output_dir,
-                                   'gdn_class1_precision_recall_f1.csv')
+                                   'metrics.csv')
         metrics_df.to_csv(metric_path, index=False, encoding='utf-8-sig')
         print(f'\n指标已保存到：{metric_path}')
 
@@ -270,20 +275,18 @@ class Main():
             'anomaly_score': total_topk_err,
         })
         pred_path = os.path.join(self.output_dir,
-                                 'gdn_anomaly_detection_results.csv')
+                                 'predictions.csv')
         result_df.to_csv(pred_path, index=False, encoding='utf-8-sig')
         print(f'预测结果已保存到：{pred_path}')
 
 
     def get_save_path(self, feature_name=''):
-        dir_path = self.env_config['save_path']
+        del feature_name
+        dir_path = Path(self.runtime_dir.name)
         if self.datestr is None:
-            self.datestr = datetime.now().strftime('%m|%d-%H:%M:%S')
+            self.datestr = datetime.now().strftime('%Y%m%d_%H%M%S')
 
-        paths = [
-            f'./pretrained/{dir_path}/best_{self.datestr}.pt',
-            f'./results/{dir_path}/{self.datestr}.csv',
-        ]
+        paths = [str(dir_path / 'checkpoints' / f'best_{self.datestr}.pt')]
         for path in paths:
             Path(os.path.dirname(path)).mkdir(parents=True, exist_ok=True)
         return paths
@@ -310,7 +313,8 @@ if __name__ == "__main__":
     parser.add_argument('-topk',                type=int,   default=6)
     parser.add_argument('-report',              type=str,   default='best')
     parser.add_argument('-load_model_path',     type=str,   default='')
-    parser.add_argument('-output_dir',          type=str,   default='results/erhai')
+    parser.add_argument('-output_dir',          type=str,
+                        default=str(PROJECT_ROOT / 'results' / 'reproduced' / 'gdn'))
     parser.add_argument('-lr',                  type=float, default=0.001)
 
     args = parser.parse_args()
@@ -320,6 +324,14 @@ if __name__ == "__main__":
     torch.manual_seed(args.random_seed)
     torch.cuda.manual_seed(args.random_seed)
     torch.cuda.manual_seed_all(args.random_seed)
+    if args.device == 'cpu':
+        # PyG aggregation on this tiny graph can otherwise differ at the last
+        # floating-point bits across thread schedules; threshold maximization
+        # then moves one or two boundary samples.  Single-thread deterministic
+        # execution makes the reported classification reproducible.
+        torch.set_num_threads(1)
+        torch.set_num_interop_threads(1)
+        torch.use_deterministic_algorithms(True)
     torch.backends.cudnn.benchmark = False
     torch.backends.cudnn.deterministic = True
     os.environ['PYTHONHASHSEED'] = str(args.random_seed)

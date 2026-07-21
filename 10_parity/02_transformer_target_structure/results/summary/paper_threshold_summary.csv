@@ -1,0 +1,7 @@
+﻿k,position_type,min_train_size_success99_ge_80pct,min_train_size_mean_acc_ge_95pct,max_observed_mean_acc
+12,fixed_adj,,,0.9336623512862695
+12,fixed_nonadj,,,0.9300911554570092
+4,fixed_adj,50000,10000,0.9999968210825804
+4,fixed_nonadj,5000,5000,0.9999990463247741
+8,fixed_adj,50000,50000,0.9999936421651606
+8,fixed_nonadj,50000,50000,0.9916979392667826

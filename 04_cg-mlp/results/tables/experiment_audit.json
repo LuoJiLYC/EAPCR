@@ -1,0 +1,257 @@
+{
+  "data": {
+    "splits": [
+      {
+        "split": "test",
+        "n_images": 500,
+        "n_classes": 10,
+        "class_counts": {
+          "airplane": 50,
+          "automobile": 50,
+          "bird": 50,
+          "cat": 50,
+          "deer": 50,
+          "dog": 50,
+          "frog": 50,
+          "horse": 50,
+          "ship": 50,
+          "truck": 50
+        },
+        "image_sizes": [
+          [
+            32,
+            32
+          ]
+        ],
+        "image_modes": [
+          "L"
+        ],
+        "pixel_values": [
+          0,
+          85,
+          170,
+          255
+        ],
+        "unique_content_hashes": 500
+      },
+      {
+        "split": "train_500",
+        "n_images": 500,
+        "n_classes": 10,
+        "class_counts": {
+          "airplane": 50,
+          "automobile": 50,
+          "bird": 50,
+          "cat": 50,
+          "deer": 50,
+          "dog": 50,
+          "frog": 50,
+          "horse": 50,
+          "ship": 50,
+          "truck": 50
+        },
+        "image_sizes": [
+          [
+            32,
+            32
+          ]
+        ],
+        "image_modes": [
+          "L"
+        ],
+        "pixel_values": [
+          0,
+          85,
+          170,
+          255
+        ],
+        "unique_content_hashes": 500
+      },
+      {
+        "split": "train_1000",
+        "n_images": 1000,
+        "n_classes": 10,
+        "class_counts": {
+          "airplane": 100,
+          "automobile": 100,
+          "bird": 100,
+          "cat": 100,
+          "deer": 100,
+          "dog": 100,
+          "frog": 100,
+          "horse": 100,
+          "ship": 100,
+          "truck": 100
+        },
+        "image_sizes": [
+          [
+            32,
+            32
+          ]
+        ],
+        "image_modes": [
+          "L"
+        ],
+        "pixel_values": [
+          0,
+          85,
+          170,
+          255
+        ],
+        "unique_content_hashes": 1000
+      },
+      {
+        "split": "train_2000",
+        "n_images": 2000,
+        "n_classes": 10,
+        "class_counts": {
+          "airplane": 200,
+          "automobile": 200,
+          "bird": 200,
+          "cat": 200,
+          "deer": 200,
+          "dog": 200,
+          "frog": 200,
+          "horse": 200,
+          "ship": 200,
+          "truck": 200
+        },
+        "image_sizes": [
+          [
+            32,
+            32
+          ]
+        ],
+        "image_modes": [
+          "L"
+        ],
+        "pixel_values": [
+          0,
+          85,
+          170,
+          255
+        ],
+        "unique_content_hashes": 1999
+      },
+      {
+        "split": "train_4000",
+        "n_images": 4000,
+        "n_classes": 10,
+        "class_counts": {
+          "airplane": 400,
+          "automobile": 400,
+          "bird": 400,
+          "cat": 400,
+          "deer": 400,
+          "dog": 400,
+          "frog": 400,
+          "horse": 400,
+          "ship": 400,
+          "truck": 400
+        },
+        "image_sizes": [
+          [
+            32,
+            32
+          ]
+        ],
+        "image_modes": [
+          "L"
+        ],
+        "pixel_values": [
+          0,
+          85,
+          170,
+          255
+        ],
+        "unique_content_hashes": 3999
+      },
+      {
+        "split": "train_7000",
+        "n_images": 7000,
+        "n_classes": 10,
+        "class_counts": {
+          "airplane": 700,
+          "automobile": 700,
+          "bird": 700,
+          "cat": 700,
+          "deer": 700,
+          "dog": 700,
+          "frog": 700,
+          "horse": 700,
+          "ship": 700,
+          "truck": 700
+        },
+        "image_sizes": [
+          [
+            32,
+            32
+          ]
+        ],
+        "image_modes": [
+          "L"
+        ],
+        "pixel_values": [
+          0,
+          85,
+          170,
+          255
+        ],
+        "unique_content_hashes": 6999
+      },
+      {
+        "split": "train_10000",
+        "n_images": 10000,
+        "n_classes": 10,
+        "class_counts": {
+          "airplane": 1000,
+          "automobile": 1000,
+          "bird": 1000,
+          "cat": 1000,
+          "deer": 1000,
+          "dog": 1000,
+          "frog": 1000,
+          "horse": 1000,
+          "ship": 1000,
+          "truck": 1000
+        },
+        "image_sizes": [
+          [
+            32,
+            32
+          ]
+        ],
+        "image_modes": [
+          "L"
+        ],
+        "pixel_values": [
+          0,
+          85,
+          170,
+          255
+        ],
+        "unique_content_hashes": 9999
+      }
+    ],
+    "train_splits_are_nested_by_content": true,
+    "nested_checks": {
+      "previous_subset_of_train_1000": true,
+      "previous_subset_of_train_2000": true,
+      "previous_subset_of_train_4000": true,
+      "previous_subset_of_train_7000": true,
+      "previous_subset_of_train_10000": true
+    },
+    "test_overlap_with_train_10000": 0
+  },
+  "results": {
+    "original_summary_rows": 600,
+    "capacity_matched_summary_rows": 60,
+    "capacity_matched_raw": {
+      "completed_json": 60,
+      "expected_json": 60,
+      "validation_errors": [],
+      "min_parameter_ratio_to_six_method_mean": 0.9999453808241713,
+      "max_parameter_ratio_to_six_method_mean": 1.0000885086553182
+    }
+  }
+}
